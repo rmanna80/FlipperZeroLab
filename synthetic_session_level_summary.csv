@@ -1,0 +1,521 @@
+session_id,device_type,department,browser,form_started,joined_network,portal_loaded,reported_suspicious,ssid_seen,submitted,max_risk_score
+S0001,iPhone,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0002,Windows Laptop,Finance,Safari,False,False,False,False,True,False,5
+S0003,Chromebook,IT,Firefox,False,False,False,False,True,False,5
+S0004,Android,Finance,Safari,True,True,True,False,True,True,88
+S0005,Android,IT,Safari,True,True,True,False,True,True,88
+S0006,Windows Laptop,Student/Guest,Chrome,False,True,False,False,True,False,15
+S0007,Android,Student/Guest,Safari,False,False,False,False,True,False,5
+S0008,Windows Laptop,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0009,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0010,iPhone,Operations,Chrome,True,True,True,False,True,True,88
+S0011,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0012,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0013,Windows Laptop,HR,Edge,False,False,False,False,True,False,5
+S0014,iPhone,Operations,Safari,False,True,True,False,True,False,25
+S0015,iPhone,Sales,Edge,True,True,True,False,True,False,53
+S0016,Android,Sales,Chrome,False,False,False,False,True,False,5
+S0017,iPhone,Finance,Safari,False,False,False,False,True,False,5
+S0018,MacBook,Finance,Chrome,False,False,False,False,True,False,5
+S0019,MacBook,Finance,Safari,False,True,True,False,True,False,25
+S0020,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0021,Windows Laptop,Sales,Firefox,False,False,False,False,True,False,5
+S0022,iPhone,Operations,Safari,False,True,False,False,True,False,15
+S0023,MacBook,Operations,Chrome,True,True,True,False,True,False,45
+S0024,MacBook,Finance,Chrome,False,False,False,False,True,False,5
+S0025,MacBook,IT,Chrome,True,True,True,False,True,True,80
+S0026,iPhone,Sales,Chrome,True,True,True,False,True,False,53
+S0027,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0028,Windows Laptop,Operations,Edge,False,True,True,False,True,False,25
+S0029,MacBook,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0030,iPhone,Sales,Firefox,False,False,False,False,True,False,5
+S0031,Windows Laptop,IT,Edge,False,True,True,True,True,False,25
+S0032,iPhone,Student/Guest,Chrome,False,True,False,False,True,False,15
+S0033,Android,Student/Guest,Safari,False,False,False,False,True,False,5
+S0034,iPhone,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0035,Windows Laptop,IT,Safari,False,True,False,False,True,False,15
+S0036,iPhone,Operations,Firefox,False,True,True,False,True,False,25
+S0037,Chromebook,Sales,Edge,True,True,True,False,True,False,45
+S0038,iPhone,Sales,Chrome,False,False,False,False,True,False,5
+S0039,iPhone,Student/Guest,Firefox,True,True,True,False,True,True,88
+S0040,Android,HR,Safari,False,False,False,False,True,False,5
+S0041,iPhone,Student/Guest,Safari,False,False,False,False,True,False,5
+S0042,Android,Sales,Safari,False,False,False,False,True,False,5
+S0043,Android,Operations,Chrome,False,True,True,False,True,False,25
+S0044,iPhone,Finance,Firefox,False,True,True,False,True,False,25
+S0045,Android,Sales,Chrome,False,False,False,False,True,False,5
+S0046,iPhone,Operations,Firefox,False,True,True,False,True,False,25
+S0047,iPad,Sales,Safari,True,True,True,False,True,True,80
+S0048,MacBook,HR,Chrome,False,True,True,False,True,False,25
+S0049,Android,Operations,Safari,True,True,True,False,True,False,53
+S0050,Windows Laptop,Operations,Edge,True,True,True,False,True,True,80
+S0051,iPhone,Student/Guest,Chrome,True,True,True,False,True,True,88
+S0052,Android,Sales,Chrome,True,True,True,False,True,False,53
+S0053,Windows Laptop,Student/Guest,Chrome,False,True,False,False,True,False,15
+S0054,Android,Operations,Chrome,True,True,True,False,True,True,88
+S0055,iPhone,HR,Chrome,True,True,True,False,True,True,88
+S0056,MacBook,Finance,Edge,True,True,True,False,True,True,80
+S0057,Android,Operations,Chrome,False,False,False,False,True,False,5
+S0058,iPad,HR,Chrome,False,False,False,False,True,False,5
+S0059,iPhone,Student/Guest,Chrome,True,True,True,False,True,True,88
+S0060,Android,Student/Guest,Safari,False,False,False,False,True,False,5
+S0061,MacBook,HR,Safari,False,False,False,False,True,False,5
+S0062,iPhone,Sales,Chrome,True,True,True,False,True,True,88
+S0063,Windows Laptop,IT,Safari,False,True,False,False,True,False,15
+S0064,Android,Finance,Safari,False,False,False,False,True,False,5
+S0065,iPhone,Student/Guest,Edge,False,False,False,False,True,False,5
+S0066,Windows Laptop,Operations,Chrome,True,True,True,True,True,False,45
+S0067,MacBook,Student/Guest,Safari,False,False,False,False,True,False,5
+S0068,Windows Laptop,Operations,Safari,False,False,False,False,True,False,5
+S0069,iPhone,Operations,Chrome,True,True,True,False,True,True,88
+S0070,Windows Laptop,Student/Guest,Chrome,True,True,True,False,True,False,45
+S0071,iPhone,IT,Firefox,True,True,True,False,True,False,53
+S0072,Chromebook,Finance,Safari,False,True,True,False,True,False,25
+S0073,iPhone,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0074,iPhone,Operations,Safari,False,False,False,False,True,False,5
+S0075,iPhone,HR,Chrome,False,True,True,False,True,False,25
+S0076,Android,IT,Chrome,False,False,False,False,True,False,5
+S0077,Windows Laptop,HR,Safari,False,False,False,False,True,False,5
+S0078,iPhone,Sales,Chrome,False,True,False,False,True,False,15
+S0079,Android,Operations,Chrome,False,False,False,False,True,False,5
+S0080,Android,Operations,Chrome,False,True,True,False,True,False,25
+S0081,iPhone,Operations,Safari,False,False,False,False,True,False,5
+S0082,Windows Laptop,Operations,Chrome,False,False,False,False,True,False,5
+S0083,Chromebook,HR,Chrome,False,False,False,False,True,False,5
+S0084,Windows Laptop,Sales,Edge,False,True,True,False,True,False,25
+S0085,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0086,iPad,IT,Safari,False,False,False,False,True,False,5
+S0087,Android,Sales,Safari,True,True,True,False,True,False,53
+S0088,iPhone,Student/Guest,Safari,False,False,False,False,True,False,5
+S0089,iPhone,Operations,Edge,False,True,True,False,True,False,25
+S0090,Windows Laptop,Sales,Safari,False,True,True,False,True,False,25
+S0091,MacBook,HR,Safari,False,True,True,False,True,False,25
+S0092,MacBook,Student/Guest,Edge,False,False,False,False,True,False,5
+S0093,iPhone,Operations,Chrome,False,True,False,False,True,False,15
+S0094,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0095,iPhone,Sales,Firefox,False,False,False,False,True,False,5
+S0096,Android,HR,Safari,False,False,False,False,True,False,5
+S0097,MacBook,Sales,Safari,True,True,True,False,True,False,45
+S0098,iPhone,Finance,Edge,False,True,True,False,True,False,25
+S0099,Chromebook,Operations,Chrome,False,False,False,False,True,False,5
+S0100,Android,Student/Guest,Safari,False,False,False,False,True,False,5
+S0101,Android,Finance,Safari,True,True,True,False,True,True,88
+S0102,iPhone,Student/Guest,Safari,False,True,True,False,True,False,25
+S0103,Android,Finance,Chrome,False,True,True,False,True,False,25
+S0104,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0105,MacBook,Finance,Safari,False,False,False,False,True,False,5
+S0106,MacBook,Finance,Chrome,False,False,False,False,True,False,5
+S0107,Windows Laptop,Student/Guest,Safari,False,True,False,False,True,False,15
+S0108,Android,Operations,Safari,False,False,False,False,True,False,5
+S0109,iPhone,HR,Chrome,False,True,True,False,True,False,25
+S0110,iPad,Finance,Safari,True,True,True,False,True,True,80
+S0111,MacBook,Finance,Safari,False,True,False,False,True,False,15
+S0112,iPhone,HR,Chrome,False,True,False,False,True,False,15
+S0113,iPhone,Student/Guest,Safari,False,False,False,False,True,False,5
+S0114,Chromebook,IT,Safari,False,True,True,False,True,False,25
+S0115,iPhone,Student/Guest,Chrome,True,True,True,False,True,False,53
+S0116,iPhone,IT,Safari,False,False,False,False,True,False,5
+S0117,Chromebook,Sales,Firefox,False,True,False,False,True,False,15
+S0118,Windows Laptop,Operations,Safari,False,False,False,False,True,False,5
+S0119,iPhone,Finance,Chrome,False,False,False,False,True,False,5
+S0120,Windows Laptop,Operations,Safari,False,False,False,False,True,False,5
+S0121,MacBook,Sales,Edge,False,False,False,False,True,False,5
+S0122,Android,Student/Guest,Safari,True,True,True,False,True,True,88
+S0123,iPhone,Student/Guest,Chrome,True,True,True,False,True,True,88
+S0124,Windows Laptop,HR,Safari,False,False,False,False,True,False,5
+S0125,Windows Laptop,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0126,iPhone,Finance,Firefox,True,True,True,False,True,False,53
+S0127,iPhone,Operations,Safari,False,False,False,False,True,False,5
+S0128,iPhone,Operations,Chrome,True,True,True,False,True,True,88
+S0129,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0130,Chromebook,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0131,Windows Laptop,Operations,Chrome,True,True,True,False,True,True,80
+S0132,iPhone,Student/Guest,Safari,True,True,True,False,True,True,88
+S0133,Windows Laptop,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0134,MacBook,Finance,Chrome,False,False,False,False,True,False,5
+S0135,iPhone,Sales,Chrome,False,True,True,False,True,False,25
+S0136,Windows Laptop,Finance,Safari,False,True,False,False,True,False,15
+S0137,Windows Laptop,IT,Firefox,True,True,True,True,True,False,45
+S0138,Android,Sales,Edge,True,True,True,False,True,True,88
+S0139,iPhone,Sales,Edge,False,True,True,False,True,False,25
+S0140,Windows Laptop,HR,Edge,False,False,False,False,True,False,5
+S0141,Android,Student/Guest,Firefox,False,True,True,False,True,False,25
+S0142,Windows Laptop,Sales,Chrome,True,True,True,False,True,True,80
+S0143,Android,Finance,Safari,False,True,True,False,True,False,25
+S0144,Android,IT,Safari,False,True,True,False,True,False,25
+S0145,Windows Laptop,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0146,Windows Laptop,Sales,Chrome,True,True,True,False,True,False,45
+S0147,iPhone,Student/Guest,Safari,False,True,True,False,True,False,25
+S0148,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0149,Windows Laptop,Student/Guest,Chrome,True,True,True,False,True,True,80
+S0150,MacBook,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0151,Android,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0152,iPad,Sales,Chrome,False,True,True,True,True,False,25
+S0153,MacBook,Operations,Edge,False,False,False,False,True,False,5
+S0154,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0155,Windows Laptop,HR,Chrome,False,False,False,False,True,False,5
+S0156,iPhone,Sales,Safari,False,False,False,False,True,False,5
+S0157,iPhone,Operations,Safari,False,False,False,False,True,False,5
+S0158,Android,Operations,Chrome,False,False,False,False,True,False,5
+S0159,iPhone,HR,Chrome,False,True,True,False,True,False,25
+S0160,Windows Laptop,Operations,Safari,False,True,True,False,True,False,25
+S0161,iPhone,Student/Guest,Safari,True,True,True,False,True,False,53
+S0162,MacBook,Student/Guest,Safari,False,False,False,False,True,False,5
+S0163,Windows Laptop,Operations,Chrome,False,False,False,False,True,False,5
+S0164,MacBook,Sales,Chrome,False,False,False,False,True,False,5
+S0165,Windows Laptop,Finance,Safari,True,True,True,False,True,True,80
+S0166,Android,Operations,Chrome,False,True,True,False,True,False,25
+S0167,Windows Laptop,Student/Guest,Edge,False,False,False,False,True,False,5
+S0168,iPad,Sales,Firefox,False,True,False,False,True,False,15
+S0169,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0170,Android,Operations,Chrome,False,True,True,False,True,False,25
+S0171,Windows Laptop,Finance,Safari,False,False,False,False,True,False,5
+S0172,iPhone,Operations,Firefox,False,True,True,False,True,False,25
+S0173,Windows Laptop,Sales,Chrome,False,False,False,False,True,False,5
+S0174,Android,Student/Guest,Safari,False,True,True,False,True,False,31
+S0175,MacBook,Operations,Chrome,False,True,True,False,True,False,31
+S0176,Android,Finance,Edge,True,True,True,True,True,True,94
+S0177,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0178,iPhone,Operations,Safari,True,True,True,False,True,False,53
+S0179,iPhone,Finance,Chrome,True,True,True,False,True,True,94
+S0180,iPhone,Finance,Chrome,False,True,False,False,True,False,21
+S0181,Android,Finance,Edge,False,True,False,False,True,False,21
+S0182,Chromebook,Finance,Chrome,False,True,False,False,True,False,21
+S0183,Android,HR,Firefox,False,True,False,False,True,False,21
+S0184,Windows Laptop,Operations,Chrome,False,True,False,False,True,False,21
+S0185,iPhone,Operations,Firefox,False,True,True,False,True,False,31
+S0186,iPhone,IT,Chrome,False,True,True,True,True,False,31
+S0187,Chromebook,Operations,Chrome,False,False,False,False,True,False,5
+S0188,iPad,Operations,Edge,False,False,False,False,True,False,5
+S0189,Android,IT,Chrome,False,True,True,False,True,False,31
+S0190,iPhone,Finance,Chrome,False,True,True,False,True,False,31
+S0191,Windows Laptop,IT,Safari,False,False,False,False,True,False,5
+S0192,Windows Laptop,Operations,Edge,False,True,True,False,True,False,31
+S0193,MacBook,Finance,Safari,False,True,True,False,True,False,31
+S0194,Windows Laptop,Finance,Safari,False,True,False,False,True,False,21
+S0195,Windows Laptop,Student/Guest,Safari,False,True,True,False,True,False,31
+S0196,Android,HR,Chrome,True,True,True,False,True,True,94
+S0197,Android,Finance,Chrome,True,True,True,False,True,True,94
+S0198,MacBook,Sales,Safari,False,True,False,False,True,False,21
+S0199,iPhone,IT,Chrome,False,False,False,False,True,False,5
+S0200,Android,Operations,Safari,False,False,False,False,True,False,5
+S0201,Windows Laptop,IT,Safari,True,True,True,False,True,True,86
+S0202,Android,HR,Chrome,False,True,True,False,True,False,31
+S0203,iPhone,Sales,Chrome,True,True,True,False,True,True,94
+S0204,iPad,Sales,Chrome,False,False,False,False,True,False,5
+S0205,iPhone,Sales,Safari,False,True,True,False,True,False,31
+S0206,Windows Laptop,Sales,Chrome,False,False,False,False,True,False,5
+S0207,iPhone,Sales,Safari,False,True,True,False,True,False,31
+S0208,MacBook,Operations,Chrome,False,False,False,False,True,False,5
+S0209,iPhone,Operations,Chrome,False,False,False,False,True,False,5
+S0210,iPhone,Finance,Safari,True,True,True,False,True,True,94
+S0211,Android,IT,Chrome,False,False,False,False,True,False,5
+S0212,Windows Laptop,Finance,Chrome,False,True,False,False,True,False,21
+S0213,MacBook,Finance,Chrome,True,True,True,False,True,True,86
+S0214,Windows Laptop,Sales,Edge,False,True,True,False,True,False,31
+S0215,Chromebook,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0216,Android,Operations,Safari,False,True,False,False,True,False,21
+S0217,Android,Sales,Safari,False,True,True,False,True,False,31
+S0218,Windows Laptop,Student/Guest,Chrome,False,True,True,False,True,False,31
+S0219,Android,IT,Safari,False,False,False,False,True,False,5
+S0220,Windows Laptop,IT,Chrome,False,True,True,False,True,False,31
+S0221,Windows Laptop,Operations,Edge,True,True,True,False,True,False,45
+S0222,iPhone,Finance,Firefox,False,True,True,False,True,False,31
+S0223,iPhone,IT,Chrome,False,True,True,False,True,False,31
+S0224,Windows Laptop,Student/Guest,Firefox,False,True,True,False,True,False,31
+S0225,Android,Operations,Safari,True,True,True,False,True,True,94
+S0226,iPhone,IT,Safari,False,False,False,False,True,False,5
+S0227,iPhone,Sales,Chrome,True,True,True,False,True,True,94
+S0228,Android,Operations,Safari,False,True,False,False,True,False,21
+S0229,Windows Laptop,Sales,Chrome,False,True,True,False,True,False,31
+S0230,Android,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0231,iPhone,Operations,Chrome,False,True,True,False,True,False,31
+S0232,Windows Laptop,IT,Chrome,False,False,False,False,True,False,5
+S0233,iPhone,IT,Chrome,False,True,True,True,True,False,31
+S0234,Windows Laptop,Sales,Chrome,False,True,False,False,True,False,21
+S0235,iPhone,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0236,iPhone,Finance,Safari,False,False,False,False,True,False,5
+S0237,Android,IT,Chrome,False,True,False,False,True,False,21
+S0238,iPhone,IT,Chrome,False,False,False,False,True,False,5
+S0239,Chromebook,Finance,Safari,True,True,True,False,True,True,86
+S0240,iPad,IT,Safari,False,True,True,True,True,False,31
+S0241,Android,Student/Guest,Chrome,True,True,True,False,True,True,94
+S0242,Windows Laptop,HR,Edge,False,False,False,False,True,False,5
+S0243,iPhone,Finance,Chrome,False,False,False,False,True,False,5
+S0244,iPhone,Sales,Edge,False,False,False,False,True,False,5
+S0245,Android,Finance,Edge,True,True,True,False,True,False,53
+S0246,iPhone,Finance,Chrome,False,True,True,False,True,False,31
+S0247,Android,Operations,Safari,False,True,True,True,True,False,31
+S0248,Windows Laptop,Sales,Chrome,False,True,True,True,True,False,31
+S0249,Chromebook,Operations,Safari,True,True,True,False,True,False,45
+S0250,Android,Student/Guest,Chrome,True,True,True,False,True,True,94
+S0251,iPhone,Student/Guest,Safari,False,True,False,False,True,False,21
+S0252,Android,Sales,Edge,False,False,False,False,True,False,5
+S0253,iPad,Operations,Chrome,True,True,True,False,True,True,86
+S0254,Chromebook,Finance,Safari,False,False,False,False,True,False,5
+S0255,Android,Operations,Chrome,False,True,False,False,True,False,21
+S0256,MacBook,HR,Chrome,False,True,True,False,True,False,31
+S0257,Chromebook,HR,Firefox,False,True,True,False,True,False,31
+S0258,MacBook,IT,Safari,True,True,True,False,True,False,45
+S0259,iPhone,Sales,Safari,True,True,True,False,True,True,94
+S0260,Android,Finance,Chrome,False,False,False,False,True,False,5
+S0261,iPhone,HR,Firefox,False,False,False,False,True,False,5
+S0262,Android,Sales,Chrome,True,True,True,False,True,True,94
+S0263,Windows Laptop,Operations,Safari,False,False,False,False,True,False,5
+S0264,iPad,Finance,Chrome,False,False,False,False,True,False,5
+S0265,Windows Laptop,Sales,Edge,False,False,False,False,True,False,5
+S0266,MacBook,Operations,Safari,False,True,False,False,True,False,21
+S0267,Windows Laptop,HR,Chrome,True,True,True,False,True,True,86
+S0268,Android,IT,Safari,True,True,True,False,True,True,94
+S0269,Windows Laptop,Finance,Safari,False,False,False,False,True,False,5
+S0270,Windows Laptop,HR,Safari,True,True,True,False,True,False,45
+S0271,iPhone,Finance,Edge,True,True,True,False,True,True,94
+S0272,iPhone,Finance,Safari,True,True,True,False,True,True,94
+S0273,iPhone,Operations,Chrome,False,True,True,False,True,False,31
+S0274,MacBook,Student/Guest,Safari,False,False,False,False,True,False,5
+S0275,iPhone,Student/Guest,Chrome,True,True,True,False,True,False,53
+S0276,Windows Laptop,Student/Guest,Safari,False,True,True,False,True,False,31
+S0277,MacBook,Sales,Safari,False,False,False,False,True,False,5
+S0278,iPad,Student/Guest,Firefox,False,False,False,False,True,False,5
+S0279,Chromebook,IT,Safari,False,False,False,False,True,False,5
+S0280,iPhone,HR,Chrome,False,False,False,False,True,False,5
+S0281,MacBook,IT,Chrome,False,False,False,False,True,False,5
+S0282,iPhone,HR,Safari,False,False,False,False,True,False,5
+S0283,Windows Laptop,Operations,Chrome,True,True,True,False,True,True,86
+S0284,Android,Finance,Chrome,False,False,False,False,True,False,5
+S0285,Android,HR,Chrome,False,True,False,False,True,False,21
+S0286,Windows Laptop,Operations,Firefox,False,True,True,False,True,False,31
+S0287,iPhone,Student/Guest,Chrome,False,True,True,False,True,False,31
+S0288,iPhone,Finance,Firefox,False,True,True,False,True,False,31
+S0289,Chromebook,Sales,Chrome,True,True,True,False,True,True,86
+S0290,Android,Finance,Safari,False,True,True,False,True,False,31
+S0291,iPhone,IT,Safari,False,True,True,False,True,False,31
+S0292,iPhone,IT,Safari,False,False,False,False,True,False,5
+S0293,Windows Laptop,Student/Guest,Firefox,False,False,False,False,True,False,5
+S0294,MacBook,Operations,Chrome,False,False,False,False,True,False,5
+S0295,Windows Laptop,Sales,Chrome,True,True,True,False,True,True,86
+S0296,Windows Laptop,HR,Safari,False,True,True,True,True,False,31
+S0297,iPad,Student/Guest,Edge,False,True,True,False,True,False,31
+S0298,Chromebook,HR,Firefox,False,False,False,False,True,False,5
+S0299,iPhone,Sales,Edge,False,True,False,False,True,False,21
+S0300,Windows Laptop,Operations,Chrome,False,False,False,False,True,False,5
+S0301,Android,HR,Safari,False,True,False,False,True,False,21
+S0302,Windows Laptop,Operations,Safari,False,True,False,False,True,False,21
+S0303,iPhone,Operations,Edge,False,True,False,False,True,False,21
+S0304,Windows Laptop,Student/Guest,Safari,False,True,True,False,True,False,31
+S0305,Android,Student/Guest,Safari,False,False,False,False,True,False,5
+S0306,Windows Laptop,HR,Safari,True,True,True,False,True,False,45
+S0307,Windows Laptop,Finance,Safari,True,True,True,False,True,False,45
+S0308,iPhone,Sales,Chrome,True,True,True,False,True,True,94
+S0309,Windows Laptop,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0310,Android,Sales,Safari,False,True,True,False,True,False,31
+S0311,Android,HR,Safari,False,True,False,False,True,False,21
+S0312,iPad,Finance,Safari,False,False,False,False,True,False,5
+S0313,iPhone,Student/Guest,Safari,False,True,True,False,True,False,31
+S0314,iPhone,Operations,Edge,False,False,False,False,True,False,5
+S0315,Android,Operations,Chrome,False,True,True,False,True,False,31
+S0316,iPhone,IT,Safari,False,False,False,False,True,False,5
+S0317,Android,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0318,Android,Sales,Edge,True,True,True,False,True,True,94
+S0319,iPhone,Student/Guest,Safari,False,True,True,False,True,False,31
+S0320,Windows Laptop,HR,Firefox,True,True,True,False,True,True,86
+S0321,iPhone,HR,Safari,True,True,True,False,True,True,94
+S0322,Android,Operations,Safari,True,True,True,False,True,False,53
+S0323,iPhone,Student/Guest,Edge,False,False,False,False,True,False,5
+S0324,Android,Student/Guest,Chrome,False,True,True,False,True,False,31
+S0325,Chromebook,Operations,Chrome,False,True,False,False,True,False,21
+S0326,Windows Laptop,Finance,Chrome,False,False,False,False,True,False,5
+S0327,Windows Laptop,Student/Guest,Safari,False,True,True,False,True,False,31
+S0328,Android,Sales,Firefox,False,False,False,False,True,False,5
+S0329,iPad,Operations,Chrome,False,True,True,False,True,False,31
+S0330,iPhone,Operations,Safari,False,False,False,False,True,False,5
+S0331,Windows Laptop,Student/Guest,Chrome,False,True,True,False,True,False,31
+S0332,iPhone,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0333,iPhone,Sales,Safari,False,True,False,False,True,False,21
+S0334,Chromebook,Finance,Chrome,False,True,False,False,True,False,21
+S0335,Android,Operations,Safari,False,False,False,False,True,False,5
+S0336,Windows Laptop,Finance,Firefox,False,True,True,False,True,False,31
+S0337,Windows Laptop,HR,Safari,False,False,False,False,True,False,5
+S0338,Windows Laptop,HR,Chrome,False,False,False,False,True,False,5
+S0339,iPhone,IT,Chrome,False,True,True,True,True,False,31
+S0340,iPad,Operations,Chrome,False,True,True,True,True,False,31
+S0341,Windows Laptop,Operations,Chrome,False,False,False,False,True,False,5
+S0342,Android,Student/Guest,Safari,False,False,False,False,True,False,5
+S0343,Windows Laptop,HR,Safari,False,False,False,False,True,False,5
+S0344,Android,IT,Edge,False,True,True,False,True,False,31
+S0345,iPad,IT,Chrome,False,False,False,False,True,False,5
+S0346,iPad,Sales,Edge,True,True,True,False,True,True,86
+S0347,Android,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0348,MacBook,Finance,Safari,False,False,False,False,True,False,5
+S0349,MacBook,Student/Guest,Edge,False,True,True,False,True,False,31
+S0350,Android,Operations,Safari,False,False,False,False,True,False,5
+S0351,Chromebook,Sales,Chrome,False,False,False,False,True,False,5
+S0352,iPhone,HR,Chrome,False,False,False,False,True,False,5
+S0353,iPhone,Sales,Chrome,False,True,True,False,True,False,25
+S0354,Chromebook,Sales,Chrome,False,True,True,False,True,False,25
+S0355,Windows Laptop,Sales,Safari,False,False,False,False,True,False,5
+S0356,iPhone,IT,Safari,False,False,False,False,True,False,5
+S0357,iPhone,Student/Guest,Safari,False,True,True,False,True,False,25
+S0358,Windows Laptop,Finance,Chrome,False,False,False,False,True,False,5
+S0359,Android,Operations,Chrome,True,True,True,False,True,False,53
+S0360,MacBook,Sales,Safari,False,True,True,False,True,False,25
+S0361,MacBook,IT,Safari,False,False,False,False,True,False,5
+S0362,Windows Laptop,Sales,Chrome,False,False,False,False,True,False,5
+S0363,Android,Sales,Chrome,True,True,True,False,True,False,53
+S0364,iPad,Sales,Safari,False,False,False,False,True,False,5
+S0365,Android,HR,Firefox,False,False,False,False,True,False,5
+S0366,iPhone,Sales,Safari,False,False,False,False,True,False,5
+S0367,Android,Operations,Firefox,True,True,True,False,True,True,88
+S0368,Android,Operations,Edge,False,True,True,False,True,False,25
+S0369,MacBook,HR,Edge,False,True,True,False,True,False,25
+S0370,Android,Sales,Chrome,True,True,True,False,True,False,53
+S0371,Android,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0372,Windows Laptop,Student/Guest,Firefox,False,False,False,False,True,False,5
+S0373,Chromebook,HR,Chrome,False,False,False,False,True,False,5
+S0374,iPhone,Sales,Chrome,True,True,True,False,True,False,53
+S0375,MacBook,Finance,Edge,False,True,True,False,True,False,25
+S0376,iPhone,Finance,Chrome,True,True,True,False,True,False,53
+S0377,Chromebook,Finance,Chrome,False,False,False,False,True,False,5
+S0378,Android,Sales,Firefox,False,True,True,False,True,False,25
+S0379,iPad,Student/Guest,Safari,False,False,False,False,True,False,5
+S0380,iPhone,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0381,Android,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0382,Android,Operations,Safari,True,True,True,False,True,False,53
+S0383,Android,IT,Chrome,False,True,False,False,True,False,15
+S0384,Android,Sales,Chrome,False,True,True,True,True,False,25
+S0385,iPad,Student/Guest,Edge,False,True,True,False,True,False,25
+S0386,iPad,Operations,Edge,False,False,False,False,True,False,5
+S0387,Android,Student/Guest,Safari,False,False,False,False,True,False,5
+S0388,Windows Laptop,Operations,Firefox,False,False,False,False,True,False,5
+S0389,Windows Laptop,Operations,Chrome,False,False,False,False,True,False,5
+S0390,iPad,Student/Guest,Firefox,False,False,False,False,True,False,5
+S0391,iPhone,IT,Edge,False,False,False,False,True,False,5
+S0392,MacBook,IT,Safari,False,True,True,False,True,False,25
+S0393,Android,Finance,Safari,False,False,False,False,True,False,5
+S0394,Android,IT,Chrome,False,True,False,False,True,False,15
+S0395,Android,Sales,Edge,False,False,False,False,True,False,5
+S0396,iPad,Operations,Safari,False,False,False,False,True,False,5
+S0397,iPhone,IT,Chrome,False,False,False,False,True,False,5
+S0398,iPhone,Sales,Safari,False,True,True,False,True,False,25
+S0399,MacBook,Operations,Edge,False,True,True,False,True,False,25
+S0400,iPhone,Operations,Safari,False,True,False,False,True,False,15
+S0401,Windows Laptop,Sales,Safari,False,False,False,False,True,False,5
+S0402,iPhone,Operations,Safari,False,True,False,False,True,False,15
+S0403,Chromebook,Sales,Safari,False,False,False,False,True,False,5
+S0404,iPhone,IT,Safari,False,True,True,True,True,False,25
+S0405,iPhone,Sales,Edge,True,True,True,False,True,False,53
+S0406,Android,Student/Guest,Safari,False,True,True,True,True,False,25
+S0407,MacBook,IT,Edge,False,True,False,False,True,False,15
+S0408,MacBook,Sales,Safari,False,True,True,False,True,False,25
+S0409,MacBook,Operations,Chrome,False,True,True,False,True,False,25
+S0410,iPhone,Operations,Chrome,False,True,False,False,True,False,15
+S0411,MacBook,Operations,Safari,False,False,False,False,True,False,5
+S0412,Chromebook,Operations,Safari,False,True,True,False,True,False,25
+S0413,Windows Laptop,Sales,Firefox,True,True,True,False,True,False,45
+S0414,MacBook,Operations,Safari,False,False,False,False,True,False,5
+S0415,Android,Sales,Safari,False,False,False,False,True,False,5
+S0416,Android,IT,Safari,True,True,True,True,True,False,53
+S0417,MacBook,Sales,Safari,True,True,True,False,True,True,80
+S0418,Android,HR,Chrome,False,False,False,False,True,False,5
+S0419,iPhone,Sales,Chrome,True,True,True,False,True,False,53
+S0420,Android,Sales,Safari,False,True,True,False,True,False,25
+S0421,iPhone,Operations,Chrome,True,True,True,False,True,False,53
+S0422,Chromebook,HR,Edge,False,True,True,False,True,False,25
+S0423,Windows Laptop,Sales,Chrome,False,False,False,False,True,False,5
+S0424,iPhone,Finance,Safari,False,True,True,False,True,False,25
+S0425,iPhone,IT,Edge,False,True,True,False,True,False,25
+S0426,Windows Laptop,Finance,Chrome,False,True,True,False,True,False,25
+S0427,Windows Laptop,Finance,Chrome,False,True,True,False,True,False,25
+S0428,iPad,IT,Chrome,True,True,True,False,True,True,80
+S0429,MacBook,Student/Guest,Safari,False,False,False,False,True,False,5
+S0430,iPad,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0431,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0432,MacBook,HR,Safari,True,True,True,True,True,False,45
+S0433,MacBook,Sales,Safari,False,True,True,True,True,False,25
+S0434,MacBook,Student/Guest,Edge,True,True,True,False,True,True,80
+S0435,Android,Student/Guest,Safari,False,True,False,False,True,False,15
+S0436,Android,Finance,Edge,False,False,False,False,True,False,5
+S0437,iPhone,Operations,Edge,False,True,False,False,True,False,15
+S0438,MacBook,HR,Chrome,False,False,False,False,True,False,5
+S0439,Chromebook,Finance,Chrome,False,False,False,False,True,False,5
+S0440,iPhone,Sales,Chrome,False,True,False,False,True,False,15
+S0441,Android,Finance,Safari,False,False,False,False,True,False,5
+S0442,MacBook,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0443,MacBook,Student/Guest,Safari,False,True,False,False,True,False,15
+S0444,iPhone,HR,Chrome,False,False,False,False,True,False,5
+S0445,MacBook,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0446,Android,Sales,Edge,False,True,True,False,True,False,25
+S0447,Chromebook,HR,Chrome,False,True,True,True,True,False,25
+S0448,Android,Sales,Chrome,False,False,False,False,True,False,5
+S0449,MacBook,Sales,Safari,False,True,True,False,True,False,25
+S0450,iPhone,IT,Chrome,True,True,True,True,True,False,53
+S0451,Android,HR,Firefox,False,True,False,False,True,False,15
+S0452,Android,IT,Chrome,False,True,False,False,True,False,15
+S0453,MacBook,Student/Guest,Firefox,False,True,False,False,True,False,15
+S0454,iPhone,Finance,Chrome,False,False,False,False,True,False,5
+S0455,Windows Laptop,Finance,Chrome,True,True,True,True,True,False,45
+S0456,Android,Finance,Chrome,False,False,False,False,True,False,5
+S0457,MacBook,Operations,Edge,False,False,False,False,True,False,5
+S0458,Windows Laptop,Student/Guest,Chrome,False,False,False,False,True,False,5
+S0459,Android,Operations,Chrome,False,False,False,False,True,False,5
+S0460,Chromebook,Operations,Safari,False,True,True,False,True,False,25
+S0461,Chromebook,Finance,Firefox,False,False,False,False,True,False,5
+S0462,iPhone,Operations,Safari,True,True,True,False,True,True,88
+S0463,iPhone,HR,Edge,False,False,False,False,True,False,5
+S0464,Windows Laptop,HR,Safari,False,False,False,False,True,False,5
+S0465,Android,Student/Guest,Chrome,False,True,False,False,True,False,15
+S0466,Chromebook,Operations,Chrome,True,True,True,False,True,True,80
+S0467,Windows Laptop,Sales,Safari,True,True,True,False,True,True,80
+S0468,Android,HR,Safari,True,True,True,False,True,False,53
+S0469,Windows Laptop,Sales,Safari,False,False,False,False,True,False,5
+S0470,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0471,Windows Laptop,Student/Guest,Chrome,False,True,True,False,True,False,25
+S0472,iPhone,Sales,Safari,True,True,True,False,True,True,88
+S0473,iPhone,Operations,Edge,False,False,False,False,True,False,5
+S0474,Android,HR,Safari,True,True,True,False,True,False,53
+S0475,iPad,Operations,Safari,False,False,False,False,True,False,5
+S0476,Windows Laptop,HR,Safari,False,True,True,False,True,False,25
+S0477,iPhone,Operations,Chrome,True,True,True,False,True,False,53
+S0478,Chromebook,Operations,Edge,False,True,True,False,True,False,25
+S0479,iPhone,Finance,Firefox,True,True,True,False,True,False,53
+S0480,iPhone,Student/Guest,Edge,True,True,True,False,True,True,88
+S0481,iPhone,Finance,Chrome,False,True,False,False,True,False,15
+S0482,Chromebook,HR,Edge,False,True,False,False,True,False,15
+S0483,Windows Laptop,Student/Guest,Edge,False,False,False,False,True,False,5
+S0484,Android,Finance,Safari,False,False,False,False,True,False,5
+S0485,iPad,Finance,Chrome,True,True,True,False,True,True,80
+S0486,Chromebook,IT,Chrome,False,False,False,False,True,False,5
+S0487,Android,Sales,Safari,False,True,True,False,True,False,25
+S0488,Windows Laptop,Finance,Chrome,False,False,False,False,True,False,5
+S0489,Android,Sales,Safari,False,False,False,False,True,False,5
+S0490,Windows Laptop,Finance,Firefox,False,False,False,False,True,False,5
+S0491,iPhone,IT,Edge,False,True,False,False,True,False,15
+S0492,iPhone,HR,Safari,False,True,True,False,True,False,25
+S0493,MacBook,IT,Safari,False,True,True,False,True,False,25
+S0494,iPhone,HR,Safari,False,False,False,False,True,False,5
+S0495,Android,Operations,Chrome,False,True,True,False,True,False,25
+S0496,Windows Laptop,Sales,Chrome,False,False,False,False,True,False,5
+S0497,iPad,HR,Chrome,False,True,False,False,True,False,15
+S0498,iPhone,HR,Safari,False,True,False,False,True,False,15
+S0499,iPhone,Operations,Chrome,True,True,True,False,True,True,88
+S0500,iPhone,Finance,Chrome,False,False,False,False,True,False,5
+S0501,iPhone,Operations,Edge,False,False,False,False,True,False,5
+S0502,iPhone,Sales,Firefox,False,False,False,False,True,False,5
+S0503,iPad,Sales,Edge,False,True,True,False,True,False,25
+S0504,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0505,Chromebook,Finance,Chrome,False,False,False,False,True,False,5
+S0506,Android,Student/Guest,Safari,False,True,False,False,True,False,15
+S0507,iPhone,IT,Chrome,True,True,True,False,True,True,88
+S0508,Windows Laptop,Student/Guest,Safari,True,True,True,False,True,True,80
+S0509,Windows Laptop,IT,Chrome,False,True,True,False,True,False,25
+S0510,Windows Laptop,Student/Guest,Safari,False,False,False,False,True,False,5
+S0511,Android,HR,Safari,False,False,False,False,True,False,5
+S0512,MacBook,HR,Safari,False,False,False,False,True,False,5
+S0513,iPhone,IT,Chrome,False,False,False,False,True,False,5
+S0514,Chromebook,HR,Firefox,True,True,True,False,True,True,80
+S0515,iPhone,Student/Guest,Edge,False,True,True,False,True,False,25
+S0516,Chromebook,Sales,Chrome,False,True,False,False,True,False,15
+S0517,MacBook,Finance,Chrome,False,False,False,False,True,False,5
+S0518,Windows Laptop,HR,Firefox,False,True,True,False,True,False,25
+S0519,Chromebook,HR,Safari,False,False,False,False,True,False,5
+S0520,Android,HR,Chrome,False,True,True,False,True,False,25

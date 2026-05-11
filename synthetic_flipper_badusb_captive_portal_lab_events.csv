@@ -1,0 +1,1268 @@
+event_id,timestamp,session_id,device_type,department,browser,event_type,hour,lunch_window,end_of_day_window,credential_entered,stored_password_value,password_captured,user_reported_suspicious,risk_score
+E00002,2026-05-10 08:00:01,S0002,Windows Laptop,Finance,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00003,2026-05-10 08:00:01,S0003,Chromebook,IT,Firefox,ssid_seen,8,False,False,False,,False,False,5
+E00001,2026-05-10 08:00:02,S0001,iPhone,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00004,2026-05-10 08:01:12,S0004,Android,Finance,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00005,2026-05-10 08:01:22,S0004,Android,Finance,Safari,joined_network,8,False,False,False,,False,False,15
+E00006,2026-05-10 08:01:49,S0004,Android,Finance,Safari,portal_loaded,8,False,False,False,,False,False,25
+E00007,2026-05-10 08:02:00,S0004,Android,Finance,Safari,form_started,8,False,False,False,,False,False,53
+E00014,2026-05-10 08:02:01,S0006,Windows Laptop,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00009,2026-05-10 08:02:12,S0005,Android,IT,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00015,2026-05-10 08:02:20,S0006,Windows Laptop,Student/Guest,Chrome,joined_network,8,False,False,False,,False,False,15
+E00008,2026-05-10 08:02:29,S0004,Android,Finance,Safari,submitted,8,False,False,True,[REDACTED],False,False,88
+E00010,2026-05-10 08:02:31,S0005,Android,IT,Safari,joined_network,8,False,False,False,,False,False,15
+E00011,2026-05-10 08:02:49,S0005,Android,IT,Safari,portal_loaded,8,False,False,False,,False,False,25
+E00012,2026-05-10 08:03:00,S0005,Android,IT,Safari,form_started,8,False,False,False,,False,False,53
+E00013,2026-05-10 08:03:28,S0005,Android,IT,Safari,submitted,8,False,False,True,[REDACTED],False,False,88
+E00020,2026-05-10 08:05:08,S0009,iPhone,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00017,2026-05-10 08:05:10,S0008,Windows Laptop,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00016,2026-05-10 08:05:14,S0007,Android,Student/Guest,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00018,2026-05-10 08:05:20,S0008,Windows Laptop,Student/Guest,Chrome,joined_network,8,False,False,False,,False,False,15
+E00019,2026-05-10 08:05:50,S0008,Windows Laptop,Student/Guest,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00021,2026-05-10 08:06:02,S0010,iPhone,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00022,2026-05-10 08:06:27,S0010,iPhone,Operations,Chrome,joined_network,8,False,False,False,,False,False,15
+E00023,2026-05-10 08:06:41,S0010,iPhone,Operations,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00026,2026-05-10 08:07:10,S0011,iPhone,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00024,2026-05-10 08:07:13,S0010,iPhone,Operations,Chrome,form_started,8,False,False,False,,False,False,53
+E00025,2026-05-10 08:07:29,S0010,iPhone,Operations,Chrome,submitted,8,False,False,True,[REDACTED],False,False,88
+E00027,2026-05-10 08:08:01,S0012,Windows Laptop,Student/Guest,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00029,2026-05-10 08:10:13,S0014,iPhone,Operations,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00028,2026-05-10 08:10:14,S0013,Windows Laptop,HR,Edge,ssid_seen,8,False,False,False,,False,False,5
+E00030,2026-05-10 08:10:33,S0014,iPhone,Operations,Safari,joined_network,8,False,False,False,,False,False,15
+E00031,2026-05-10 08:10:46,S0014,iPhone,Operations,Safari,portal_loaded,8,False,False,False,,False,False,25
+E00036,2026-05-10 08:11:08,S0016,Android,Sales,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00032,2026-05-10 08:11:13,S0015,iPhone,Sales,Edge,ssid_seen,8,False,False,False,,False,False,5
+E00033,2026-05-10 08:11:27,S0015,iPhone,Sales,Edge,joined_network,8,False,False,False,,False,False,15
+E00034,2026-05-10 08:11:42,S0015,iPhone,Sales,Edge,portal_loaded,8,False,False,False,,False,False,25
+E00035,2026-05-10 08:12:03,S0015,iPhone,Sales,Edge,form_started,8,False,False,False,,False,False,53
+E00037,2026-05-10 08:12:10,S0017,iPhone,Finance,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00038,2026-05-10 08:14:08,S0018,MacBook,Finance,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00039,2026-05-10 08:14:10,S0019,MacBook,Finance,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00040,2026-05-10 08:14:22,S0019,MacBook,Finance,Safari,joined_network,8,False,False,False,,False,False,15
+E00041,2026-05-10 08:14:50,S0019,MacBook,Finance,Safari,portal_loaded,8,False,False,False,,False,False,25
+E00043,2026-05-10 08:16:08,S0021,Windows Laptop,Sales,Firefox,ssid_seen,8,False,False,False,,False,False,5
+E00042,2026-05-10 08:16:14,S0020,iPhone,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00044,2026-05-10 08:18:10,S0022,iPhone,Operations,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00045,2026-05-10 08:18:21,S0022,iPhone,Operations,Safari,joined_network,8,False,False,False,,False,False,15
+E00046,2026-05-10 08:19:04,S0023,MacBook,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00047,2026-05-10 08:19:24,S0023,MacBook,Operations,Chrome,joined_network,8,False,False,False,,False,False,15
+E00048,2026-05-10 08:19:54,S0023,MacBook,Operations,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00049,2026-05-10 08:20:00,S0023,MacBook,Operations,Chrome,form_started,8,False,False,False,,False,False,45
+E00051,2026-05-10 08:21:05,S0025,MacBook,IT,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00050,2026-05-10 08:21:06,S0024,MacBook,Finance,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00052,2026-05-10 08:21:24,S0025,MacBook,IT,Chrome,joined_network,8,False,False,False,,False,False,15
+E00053,2026-05-10 08:21:42,S0025,MacBook,IT,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00054,2026-05-10 08:22:01,S0025,MacBook,IT,Chrome,form_started,8,False,False,False,,False,False,45
+E00055,2026-05-10 08:22:23,S0025,MacBook,IT,Chrome,submitted,8,False,False,True,[REDACTED],False,False,80
+E00056,2026-05-10 08:28:09,S0026,iPhone,Sales,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00060,2026-05-10 08:28:10,S0027,iPhone,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00057,2026-05-10 08:28:20,S0026,iPhone,Sales,Chrome,joined_network,8,False,False,False,,False,False,15
+E00058,2026-05-10 08:28:44,S0026,iPhone,Sales,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00061,2026-05-10 08:29:06,S0028,Windows Laptop,Operations,Edge,ssid_seen,8,False,False,False,,False,False,5
+E00065,2026-05-10 08:29:07,S0030,iPhone,Sales,Firefox,ssid_seen,8,False,False,False,,False,False,5
+E00059,2026-05-10 08:29:11,S0026,iPhone,Sales,Chrome,form_started,8,False,False,False,,False,False,53
+E00064,2026-05-10 08:29:14,S0029,MacBook,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00062,2026-05-10 08:29:31,S0028,Windows Laptop,Operations,Edge,joined_network,8,False,False,False,,False,False,15
+E00063,2026-05-10 08:29:47,S0028,Windows Laptop,Operations,Edge,portal_loaded,8,False,False,False,,False,False,25
+E00066,2026-05-10 08:31:01,S0031,Windows Laptop,IT,Edge,ssid_seen,8,False,False,False,,False,False,5
+E00072,2026-05-10 08:31:04,S0033,Android,Student/Guest,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00070,2026-05-10 08:31:13,S0032,iPhone,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00067,2026-05-10 08:31:27,S0031,Windows Laptop,IT,Edge,joined_network,8,False,False,False,,False,False,15
+E00071,2026-05-10 08:31:28,S0032,iPhone,Student/Guest,Chrome,joined_network,8,False,False,False,,False,False,15
+E00068,2026-05-10 08:31:44,S0031,Windows Laptop,IT,Edge,portal_loaded,8,False,False,False,,False,False,25
+E00069,2026-05-10 08:32:04,S0031,Windows Laptop,IT,Edge,reported_suspicious,8,False,False,False,,False,True,0
+E00074,2026-05-10 08:32:11,S0035,Windows Laptop,IT,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00073,2026-05-10 08:32:14,S0034,iPhone,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00075,2026-05-10 08:32:25,S0035,Windows Laptop,IT,Safari,joined_network,8,False,False,False,,False,False,15
+E00076,2026-05-10 08:33:04,S0036,iPhone,Operations,Firefox,ssid_seen,8,False,False,False,,False,False,5
+E00079,2026-05-10 08:33:06,S0037,Chromebook,Sales,Edge,ssid_seen,8,False,False,False,,False,False,5
+E00077,2026-05-10 08:33:31,S0036,iPhone,Operations,Firefox,joined_network,8,False,False,False,,False,False,15
+E00080,2026-05-10 08:33:33,S0037,Chromebook,Sales,Edge,joined_network,8,False,False,False,,False,False,15
+E00078,2026-05-10 08:33:41,S0036,iPhone,Operations,Firefox,portal_loaded,8,False,False,False,,False,False,25
+E00081,2026-05-10 08:33:50,S0037,Chromebook,Sales,Edge,portal_loaded,8,False,False,False,,False,False,25
+E00082,2026-05-10 08:34:14,S0037,Chromebook,Sales,Edge,form_started,8,False,False,False,,False,False,45
+E00084,2026-05-10 08:35:00,S0039,iPhone,Student/Guest,Firefox,ssid_seen,8,False,False,False,,False,False,5
+E00083,2026-05-10 08:35:11,S0038,iPhone,Sales,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00085,2026-05-10 08:35:21,S0039,iPhone,Student/Guest,Firefox,joined_network,8,False,False,False,,False,False,15
+E00086,2026-05-10 08:35:40,S0039,iPhone,Student/Guest,Firefox,portal_loaded,8,False,False,False,,False,False,25
+E00089,2026-05-10 08:36:08,S0040,Android,HR,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00087,2026-05-10 08:36:12,S0039,iPhone,Student/Guest,Firefox,form_started,8,False,False,False,,False,False,53
+E00088,2026-05-10 08:36:34,S0039,iPhone,Student/Guest,Firefox,submitted,8,False,False,True,[REDACTED],False,False,88
+E00090,2026-05-10 08:37:01,S0041,iPhone,Student/Guest,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00091,2026-05-10 08:39:09,S0042,Android,Sales,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00092,2026-05-10 08:41:09,S0043,Android,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00093,2026-05-10 08:41:23,S0043,Android,Operations,Chrome,joined_network,8,False,False,False,,False,False,15
+E00094,2026-05-10 08:41:45,S0043,Android,Operations,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00095,2026-05-10 08:42:13,S0044,iPhone,Finance,Firefox,ssid_seen,8,False,False,False,,False,False,5
+E00096,2026-05-10 08:42:21,S0044,iPhone,Finance,Firefox,joined_network,8,False,False,False,,False,False,15
+E00097,2026-05-10 08:42:52,S0044,iPhone,Finance,Firefox,portal_loaded,8,False,False,False,,False,False,25
+E00102,2026-05-10 08:44:02,S0047,iPad,Sales,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00099,2026-05-10 08:44:06,S0046,iPhone,Operations,Firefox,ssid_seen,8,False,False,False,,False,False,5
+E00110,2026-05-10 08:44:07,S0049,Android,Operations,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00107,2026-05-10 08:44:09,S0048,MacBook,HR,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00098,2026-05-10 08:44:12,S0045,Android,Sales,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00100,2026-05-10 08:44:21,S0046,iPhone,Operations,Firefox,joined_network,8,False,False,False,,False,False,15
+E00103,2026-05-10 08:44:21,S0047,iPad,Sales,Safari,joined_network,8,False,False,False,,False,False,15
+E00111,2026-05-10 08:44:24,S0049,Android,Operations,Safari,joined_network,8,False,False,False,,False,False,15
+E00108,2026-05-10 08:44:29,S0048,MacBook,HR,Chrome,joined_network,8,False,False,False,,False,False,15
+E00101,2026-05-10 08:44:40,S0046,iPhone,Operations,Firefox,portal_loaded,8,False,False,False,,False,False,25
+E00109,2026-05-10 08:44:41,S0048,MacBook,HR,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00112,2026-05-10 08:44:45,S0049,Android,Operations,Safari,portal_loaded,8,False,False,False,,False,False,25
+E00104,2026-05-10 08:44:51,S0047,iPad,Sales,Safari,portal_loaded,8,False,False,False,,False,False,25
+E00114,2026-05-10 08:45:00,S0050,Windows Laptop,Operations,Edge,ssid_seen,8,False,False,False,,False,False,5
+E00105,2026-05-10 08:45:03,S0047,iPad,Sales,Safari,form_started,8,False,False,False,,False,False,45
+E00113,2026-05-10 08:45:12,S0049,Android,Operations,Safari,form_started,8,False,False,False,,False,False,53
+E00119,2026-05-10 08:45:14,S0051,iPhone,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00120,2026-05-10 08:45:20,S0051,iPhone,Student/Guest,Chrome,joined_network,8,False,False,False,,False,False,15
+E00106,2026-05-10 08:45:20,S0047,iPad,Sales,Safari,submitted,8,False,False,True,[REDACTED],False,False,80
+E00115,2026-05-10 08:45:28,S0050,Windows Laptop,Operations,Edge,joined_network,8,False,False,False,,False,False,15
+E00121,2026-05-10 08:45:50,S0051,iPhone,Student/Guest,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00116,2026-05-10 08:45:52,S0050,Windows Laptop,Operations,Edge,portal_loaded,8,False,False,False,,False,False,25
+E00117,2026-05-10 08:46:06,S0050,Windows Laptop,Operations,Edge,form_started,8,False,False,False,,False,False,45
+E00122,2026-05-10 08:46:10,S0051,iPhone,Student/Guest,Chrome,form_started,8,False,False,False,,False,False,53
+E00118,2026-05-10 08:46:23,S0050,Windows Laptop,Operations,Edge,submitted,8,False,False,True,[REDACTED],False,False,80
+E00123,2026-05-10 08:46:33,S0051,iPhone,Student/Guest,Chrome,submitted,8,False,False,True,[REDACTED],False,False,88
+E00128,2026-05-10 08:47:00,S0053,Windows Laptop,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00124,2026-05-10 08:47:14,S0052,Android,Sales,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00129,2026-05-10 08:47:20,S0053,Windows Laptop,Student/Guest,Chrome,joined_network,8,False,False,False,,False,False,15
+E00125,2026-05-10 08:47:23,S0052,Android,Sales,Chrome,joined_network,8,False,False,False,,False,False,15
+E00126,2026-05-10 08:47:51,S0052,Android,Sales,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00127,2026-05-10 08:48:00,S0052,Android,Sales,Chrome,form_started,8,False,False,False,,False,False,53
+E00130,2026-05-10 08:49:01,S0054,Android,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00135,2026-05-10 08:49:11,S0055,iPhone,HR,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00136,2026-05-10 08:49:25,S0055,iPhone,HR,Chrome,joined_network,8,False,False,False,,False,False,15
+E00131,2026-05-10 08:49:28,S0054,Android,Operations,Chrome,joined_network,8,False,False,False,,False,False,15
+E00132,2026-05-10 08:49:42,S0054,Android,Operations,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00137,2026-05-10 08:49:45,S0055,iPhone,HR,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00133,2026-05-10 08:50:08,S0054,Android,Operations,Chrome,form_started,8,False,False,False,,False,False,53
+E00138,2026-05-10 08:50:08,S0055,iPhone,HR,Chrome,form_started,8,False,False,False,,False,False,53
+E00139,2026-05-10 08:50:33,S0055,iPhone,HR,Chrome,submitted,8,False,False,True,[REDACTED],False,False,88
+E00134,2026-05-10 08:50:33,S0054,Android,Operations,Chrome,submitted,8,False,False,True,[REDACTED],False,False,88
+E00146,2026-05-10 08:52:00,S0058,iPad,HR,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00140,2026-05-10 08:52:05,S0056,MacBook,Finance,Edge,ssid_seen,8,False,False,False,,False,False,5
+E00145,2026-05-10 08:52:05,S0057,Android,Operations,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00141,2026-05-10 08:52:33,S0056,MacBook,Finance,Edge,joined_network,8,False,False,False,,False,False,15
+E00142,2026-05-10 08:52:47,S0056,MacBook,Finance,Edge,portal_loaded,8,False,False,False,,False,False,25
+E00143,2026-05-10 08:53:00,S0056,MacBook,Finance,Edge,form_started,8,False,False,False,,False,False,45
+E00144,2026-05-10 08:53:31,S0056,MacBook,Finance,Edge,submitted,8,False,False,True,[REDACTED],False,False,80
+E00147,2026-05-10 08:55:14,S0059,iPhone,Student/Guest,Chrome,ssid_seen,8,False,False,False,,False,False,5
+E00148,2026-05-10 08:55:20,S0059,iPhone,Student/Guest,Chrome,joined_network,8,False,False,False,,False,False,15
+E00149,2026-05-10 08:55:53,S0059,iPhone,Student/Guest,Chrome,portal_loaded,8,False,False,False,,False,False,25
+E00152,2026-05-10 08:56:07,S0060,Android,Student/Guest,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00150,2026-05-10 08:56:10,S0059,iPhone,Student/Guest,Chrome,form_started,8,False,False,False,,False,False,53
+E00151,2026-05-10 08:56:31,S0059,iPhone,Student/Guest,Chrome,submitted,8,False,False,True,[REDACTED],False,False,88
+E00153,2026-05-10 08:59:14,S0061,MacBook,HR,Safari,ssid_seen,8,False,False,False,,False,False,5
+E00159,2026-05-10 09:02:07,S0063,Windows Laptop,IT,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00154,2026-05-10 09:02:13,S0062,iPhone,Sales,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00160,2026-05-10 09:02:20,S0063,Windows Laptop,IT,Safari,joined_network,9,False,False,False,,False,False,15
+E00155,2026-05-10 09:02:25,S0062,iPhone,Sales,Chrome,joined_network,9,False,False,False,,False,False,15
+E00156,2026-05-10 09:02:46,S0062,iPhone,Sales,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00157,2026-05-10 09:03:11,S0062,iPhone,Sales,Chrome,form_started,9,False,False,False,,False,False,53
+E00158,2026-05-10 09:03:33,S0062,iPhone,Sales,Chrome,submitted,9,False,False,True,[REDACTED],False,False,88
+E00161,2026-05-10 09:04:12,S0064,Android,Finance,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00162,2026-05-10 09:05:13,S0065,iPhone,Student/Guest,Edge,ssid_seen,9,False,False,False,,False,False,5
+E00163,2026-05-10 09:06:12,S0066,Windows Laptop,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00164,2026-05-10 09:06:23,S0066,Windows Laptop,Operations,Chrome,joined_network,9,False,False,False,,False,False,15
+E00165,2026-05-10 09:06:42,S0066,Windows Laptop,Operations,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00168,2026-05-10 09:07:09,S0067,MacBook,Student/Guest,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00166,2026-05-10 09:07:10,S0066,Windows Laptop,Operations,Chrome,form_started,9,False,False,False,,False,False,45
+E00169,2026-05-10 09:07:11,S0068,Windows Laptop,Operations,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00167,2026-05-10 09:07:32,S0066,Windows Laptop,Operations,Chrome,reported_suspicious,9,False,False,False,,False,True,0
+E00179,2026-05-10 09:08:06,S0071,iPhone,IT,Firefox,ssid_seen,9,False,False,False,,False,False,5
+E00175,2026-05-10 09:08:08,S0070,Windows Laptop,Student/Guest,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00170,2026-05-10 09:08:12,S0069,iPhone,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00176,2026-05-10 09:08:28,S0070,Windows Laptop,Student/Guest,Chrome,joined_network,9,False,False,False,,False,False,15
+E00180,2026-05-10 09:08:33,S0071,iPhone,IT,Firefox,joined_network,9,False,False,False,,False,False,15
+E00171,2026-05-10 09:08:34,S0069,iPhone,Operations,Chrome,joined_network,9,False,False,False,,False,False,15
+E00181,2026-05-10 09:08:41,S0071,iPhone,IT,Firefox,portal_loaded,9,False,False,False,,False,False,25
+E00177,2026-05-10 09:08:42,S0070,Windows Laptop,Student/Guest,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00172,2026-05-10 09:08:48,S0069,iPhone,Operations,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00182,2026-05-10 09:09:05,S0071,iPhone,IT,Firefox,form_started,9,False,False,False,,False,False,53
+E00183,2026-05-10 09:09:07,S0072,Chromebook,Finance,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00186,2026-05-10 09:09:08,S0073,iPhone,Student/Guest,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00173,2026-05-10 09:09:13,S0069,iPhone,Operations,Chrome,form_started,9,False,False,False,,False,False,53
+E00178,2026-05-10 09:09:14,S0070,Windows Laptop,Student/Guest,Chrome,form_started,9,False,False,False,,False,False,45
+E00184,2026-05-10 09:09:27,S0072,Chromebook,Finance,Safari,joined_network,9,False,False,False,,False,False,15
+E00174,2026-05-10 09:09:29,S0069,iPhone,Operations,Chrome,submitted,9,False,False,True,[REDACTED],False,False,88
+E00185,2026-05-10 09:09:51,S0072,Chromebook,Finance,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00187,2026-05-10 09:12:05,S0074,iPhone,Operations,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00188,2026-05-10 09:12:05,S0075,iPhone,HR,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00189,2026-05-10 09:12:31,S0075,iPhone,HR,Chrome,joined_network,9,False,False,False,,False,False,15
+E00190,2026-05-10 09:12:42,S0075,iPhone,HR,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00191,2026-05-10 09:13:06,S0076,Android,IT,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00192,2026-05-10 09:15:00,S0077,Windows Laptop,HR,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00193,2026-05-10 09:16:00,S0078,iPhone,Sales,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00195,2026-05-10 09:16:10,S0079,Android,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00194,2026-05-10 09:16:31,S0078,iPhone,Sales,Chrome,joined_network,9,False,False,False,,False,False,15
+E00196,2026-05-10 09:17:01,S0080,Android,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00199,2026-05-10 09:17:04,S0081,iPhone,Operations,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00200,2026-05-10 09:17:13,S0082,Windows Laptop,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00197,2026-05-10 09:17:26,S0080,Android,Operations,Chrome,joined_network,9,False,False,False,,False,False,15
+E00198,2026-05-10 09:17:41,S0080,Android,Operations,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00201,2026-05-10 09:18:05,S0083,Chromebook,HR,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00206,2026-05-10 09:19:02,S0086,iPad,IT,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00205,2026-05-10 09:19:05,S0085,iPhone,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00202,2026-05-10 09:19:08,S0084,Windows Laptop,Sales,Edge,ssid_seen,9,False,False,False,,False,False,5
+E00203,2026-05-10 09:19:29,S0084,Windows Laptop,Sales,Edge,joined_network,9,False,False,False,,False,False,15
+E00204,2026-05-10 09:19:43,S0084,Windows Laptop,Sales,Edge,portal_loaded,9,False,False,False,,False,False,25
+E00207,2026-05-10 09:22:03,S0087,Android,Sales,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00208,2026-05-10 09:22:23,S0087,Android,Sales,Safari,joined_network,9,False,False,False,,False,False,15
+E00209,2026-05-10 09:22:52,S0087,Android,Sales,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00211,2026-05-10 09:23:02,S0088,iPhone,Student/Guest,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00210,2026-05-10 09:23:09,S0087,Android,Sales,Safari,form_started,9,False,False,False,,False,False,53
+E00215,2026-05-10 09:24:00,S0090,Windows Laptop,Sales,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00212,2026-05-10 09:24:07,S0089,iPhone,Operations,Edge,ssid_seen,9,False,False,False,,False,False,5
+E00216,2026-05-10 09:24:22,S0090,Windows Laptop,Sales,Safari,joined_network,9,False,False,False,,False,False,15
+E00213,2026-05-10 09:24:23,S0089,iPhone,Operations,Edge,joined_network,9,False,False,False,,False,False,15
+E00214,2026-05-10 09:24:45,S0089,iPhone,Operations,Edge,portal_loaded,9,False,False,False,,False,False,25
+E00217,2026-05-10 09:24:50,S0090,Windows Laptop,Sales,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00222,2026-05-10 09:25:00,S0093,iPhone,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00218,2026-05-10 09:25:02,S0091,MacBook,HR,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00221,2026-05-10 09:25:11,S0092,MacBook,Student/Guest,Edge,ssid_seen,9,False,False,False,,False,False,5
+E00219,2026-05-10 09:25:21,S0091,MacBook,HR,Safari,joined_network,9,False,False,False,,False,False,15
+E00223,2026-05-10 09:25:28,S0093,iPhone,Operations,Chrome,joined_network,9,False,False,False,,False,False,15
+E00220,2026-05-10 09:25:52,S0091,MacBook,HR,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00224,2026-05-10 09:26:14,S0094,iPhone,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00225,2026-05-10 09:27:11,S0095,iPhone,Sales,Firefox,ssid_seen,9,False,False,False,,False,False,5
+E00226,2026-05-10 09:28:01,S0096,Android,HR,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00227,2026-05-10 09:29:13,S0097,MacBook,Sales,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00228,2026-05-10 09:29:30,S0097,MacBook,Sales,Safari,joined_network,9,False,False,False,,False,False,15
+E00229,2026-05-10 09:29:50,S0097,MacBook,Sales,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00230,2026-05-10 09:30:03,S0097,MacBook,Sales,Safari,form_started,9,False,False,False,,False,False,45
+E00231,2026-05-10 09:30:09,S0098,iPhone,Finance,Edge,ssid_seen,9,False,False,False,,False,False,5
+E00232,2026-05-10 09:30:23,S0098,iPhone,Finance,Edge,joined_network,9,False,False,False,,False,False,15
+E00233,2026-05-10 09:30:53,S0098,iPhone,Finance,Edge,portal_loaded,9,False,False,False,,False,False,25
+E00235,2026-05-10 09:31:02,S0100,Android,Student/Guest,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00234,2026-05-10 09:31:03,S0099,Chromebook,Operations,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00241,2026-05-10 09:32:12,S0102,iPhone,Student/Guest,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00236,2026-05-10 09:32:13,S0101,Android,Finance,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00242,2026-05-10 09:32:24,S0102,iPhone,Student/Guest,Safari,joined_network,9,False,False,False,,False,False,15
+E00237,2026-05-10 09:32:30,S0101,Android,Finance,Safari,joined_network,9,False,False,False,,False,False,15
+E00243,2026-05-10 09:32:53,S0102,iPhone,Student/Guest,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00238,2026-05-10 09:32:53,S0101,Android,Finance,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00244,2026-05-10 09:33:03,S0103,Android,Finance,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00239,2026-05-10 09:33:04,S0101,Android,Finance,Safari,form_started,9,False,False,False,,False,False,53
+E00245,2026-05-10 09:33:23,S0103,Android,Finance,Chrome,joined_network,9,False,False,False,,False,False,15
+E00240,2026-05-10 09:33:34,S0101,Android,Finance,Safari,submitted,9,False,False,True,[REDACTED],False,False,88
+E00246,2026-05-10 09:33:44,S0103,Android,Finance,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00247,2026-05-10 09:35:06,S0104,Windows Laptop,Student/Guest,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00248,2026-05-10 09:40:00,S0105,MacBook,Finance,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00249,2026-05-10 09:40:14,S0106,MacBook,Finance,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00250,2026-05-10 09:42:06,S0107,Windows Laptop,Student/Guest,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00251,2026-05-10 09:42:34,S0107,Windows Laptop,Student/Guest,Safari,joined_network,9,False,False,False,,False,False,15
+E00252,2026-05-10 09:43:10,S0108,Android,Operations,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00253,2026-05-10 09:44:06,S0109,iPhone,HR,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00254,2026-05-10 09:44:32,S0109,iPhone,HR,Chrome,joined_network,9,False,False,False,,False,False,15
+E00255,2026-05-10 09:44:43,S0109,iPhone,HR,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00256,2026-05-10 09:45:11,S0110,iPad,Finance,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00257,2026-05-10 09:45:30,S0110,iPad,Finance,Safari,joined_network,9,False,False,False,,False,False,15
+E00258,2026-05-10 09:45:53,S0110,iPad,Finance,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00263,2026-05-10 09:46:06,S0112,iPhone,HR,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00261,2026-05-10 09:46:08,S0111,MacBook,Finance,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00259,2026-05-10 09:46:08,S0110,iPad,Finance,Safari,form_started,9,False,False,False,,False,False,45
+E00264,2026-05-10 09:46:20,S0112,iPhone,HR,Chrome,joined_network,9,False,False,False,,False,False,15
+E00262,2026-05-10 09:46:25,S0111,MacBook,Finance,Safari,joined_network,9,False,False,False,,False,False,15
+E00260,2026-05-10 09:46:25,S0110,iPad,Finance,Safari,submitted,9,False,False,True,[REDACTED],False,False,80
+E00265,2026-05-10 09:47:02,S0113,iPhone,Student/Guest,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00269,2026-05-10 09:47:06,S0115,iPhone,Student/Guest,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00266,2026-05-10 09:47:08,S0114,Chromebook,IT,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00267,2026-05-10 09:47:32,S0114,Chromebook,IT,Safari,joined_network,9,False,False,False,,False,False,15
+E00270,2026-05-10 09:47:33,S0115,iPhone,Student/Guest,Chrome,joined_network,9,False,False,False,,False,False,15
+E00268,2026-05-10 09:47:52,S0114,Chromebook,IT,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00271,2026-05-10 09:47:53,S0115,iPhone,Student/Guest,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00272,2026-05-10 09:48:10,S0115,iPhone,Student/Guest,Chrome,form_started,9,False,False,False,,False,False,53
+E00273,2026-05-10 09:51:02,S0116,iPhone,IT,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00274,2026-05-10 09:52:11,S0117,Chromebook,Sales,Firefox,ssid_seen,9,False,False,False,,False,False,5
+E00275,2026-05-10 09:52:33,S0117,Chromebook,Sales,Firefox,joined_network,9,False,False,False,,False,False,15
+E00276,2026-05-10 09:54:11,S0118,Windows Laptop,Operations,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00277,2026-05-10 09:56:09,S0119,iPhone,Finance,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00278,2026-05-10 09:57:14,S0120,Windows Laptop,Operations,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00279,2026-05-10 09:58:06,S0121,MacBook,Sales,Edge,ssid_seen,9,False,False,False,,False,False,5
+E00285,2026-05-10 09:59:01,S0123,iPhone,Student/Guest,Chrome,ssid_seen,9,False,False,False,,False,False,5
+E00280,2026-05-10 09:59:12,S0122,Android,Student/Guest,Safari,ssid_seen,9,False,False,False,,False,False,5
+E00281,2026-05-10 09:59:23,S0122,Android,Student/Guest,Safari,joined_network,9,False,False,False,,False,False,15
+E00286,2026-05-10 09:59:32,S0123,iPhone,Student/Guest,Chrome,joined_network,9,False,False,False,,False,False,15
+E00282,2026-05-10 09:59:45,S0122,Android,Student/Guest,Safari,portal_loaded,9,False,False,False,,False,False,25
+E00287,2026-05-10 09:59:51,S0123,iPhone,Student/Guest,Chrome,portal_loaded,9,False,False,False,,False,False,25
+E00290,2026-05-10 10:00:01,S0124,Windows Laptop,HR,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00288,2026-05-10 10:00:10,S0123,iPhone,Student/Guest,Chrome,form_started,10,False,False,False,,False,False,53
+E00283,2026-05-10 10:00:14,S0122,Android,Student/Guest,Safari,form_started,10,False,False,False,,False,False,53
+E00284,2026-05-10 10:00:30,S0122,Android,Student/Guest,Safari,submitted,10,False,False,True,[REDACTED],False,False,88
+E00289,2026-05-10 10:00:33,S0123,iPhone,Student/Guest,Chrome,submitted,10,False,False,True,[REDACTED],False,False,88
+E00294,2026-05-10 10:01:02,S0126,iPhone,Finance,Firefox,ssid_seen,10,False,False,False,,False,False,5
+E00291,2026-05-10 10:01:14,S0125,Windows Laptop,Student/Guest,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00292,2026-05-10 10:01:22,S0125,Windows Laptop,Student/Guest,Chrome,joined_network,10,False,False,False,,False,False,15
+E00295,2026-05-10 10:01:22,S0126,iPhone,Finance,Firefox,joined_network,10,False,False,False,,False,False,15
+E00293,2026-05-10 10:01:43,S0125,Windows Laptop,Student/Guest,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00296,2026-05-10 10:01:52,S0126,iPhone,Finance,Firefox,portal_loaded,10,False,False,False,,False,False,25
+E00297,2026-05-10 10:02:01,S0126,iPhone,Finance,Firefox,form_started,10,False,False,False,,False,False,53
+E00298,2026-05-10 10:03:11,S0127,iPhone,Operations,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00299,2026-05-10 10:04:08,S0128,iPhone,Operations,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00300,2026-05-10 10:04:21,S0128,iPhone,Operations,Chrome,joined_network,10,False,False,False,,False,False,15
+E00301,2026-05-10 10:04:51,S0128,iPhone,Operations,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00302,2026-05-10 10:05:13,S0128,iPhone,Operations,Chrome,form_started,10,False,False,False,,False,False,53
+E00303,2026-05-10 10:05:26,S0128,iPhone,Operations,Chrome,submitted,10,False,False,True,[REDACTED],False,False,88
+E00304,2026-05-10 10:06:02,S0129,iPhone,Operations,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00305,2026-05-10 10:09:05,S0130,Chromebook,Student/Guest,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00306,2026-05-10 10:10:10,S0131,Windows Laptop,Operations,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00307,2026-05-10 10:10:24,S0131,Windows Laptop,Operations,Chrome,joined_network,10,False,False,False,,False,False,15
+E00308,2026-05-10 10:10:45,S0131,Windows Laptop,Operations,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00311,2026-05-10 10:11:04,S0132,iPhone,Student/Guest,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00316,2026-05-10 10:11:07,S0133,Windows Laptop,Student/Guest,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00309,2026-05-10 10:11:09,S0131,Windows Laptop,Operations,Chrome,form_started,10,False,False,False,,False,False,45
+E00312,2026-05-10 10:11:26,S0132,iPhone,Student/Guest,Safari,joined_network,10,False,False,False,,False,False,15
+E00310,2026-05-10 10:11:28,S0131,Windows Laptop,Operations,Chrome,submitted,10,False,False,True,[REDACTED],False,False,80
+E00313,2026-05-10 10:11:44,S0132,iPhone,Student/Guest,Safari,portal_loaded,10,False,False,False,,False,False,25
+E00314,2026-05-10 10:12:09,S0132,iPhone,Student/Guest,Safari,form_started,10,False,False,False,,False,False,53
+E00315,2026-05-10 10:12:21,S0132,iPhone,Student/Guest,Safari,submitted,10,False,False,True,[REDACTED],False,False,88
+E00317,2026-05-10 10:13:05,S0134,MacBook,Finance,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00318,2026-05-10 10:15:06,S0135,iPhone,Sales,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00319,2026-05-10 10:15:31,S0135,iPhone,Sales,Chrome,joined_network,10,False,False,False,,False,False,15
+E00320,2026-05-10 10:15:42,S0135,iPhone,Sales,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00323,2026-05-10 10:16:03,S0137,Windows Laptop,IT,Firefox,ssid_seen,10,False,False,False,,False,False,5
+E00321,2026-05-10 10:16:04,S0136,Windows Laptop,Finance,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00322,2026-05-10 10:16:21,S0136,Windows Laptop,Finance,Safari,joined_network,10,False,False,False,,False,False,15
+E00324,2026-05-10 10:16:22,S0137,Windows Laptop,IT,Firefox,joined_network,10,False,False,False,,False,False,15
+E00325,2026-05-10 10:16:54,S0137,Windows Laptop,IT,Firefox,portal_loaded,10,False,False,False,,False,False,25
+E00326,2026-05-10 10:17:02,S0137,Windows Laptop,IT,Firefox,form_started,10,False,False,False,,False,False,45
+E00328,2026-05-10 10:17:03,S0138,Android,Sales,Edge,ssid_seen,10,False,False,False,,False,False,5
+E00329,2026-05-10 10:17:27,S0138,Android,Sales,Edge,joined_network,10,False,False,False,,False,False,15
+E00327,2026-05-10 10:17:27,S0137,Windows Laptop,IT,Firefox,reported_suspicious,10,False,False,False,,False,True,0
+E00330,2026-05-10 10:17:51,S0138,Android,Sales,Edge,portal_loaded,10,False,False,False,,False,False,25
+E00331,2026-05-10 10:18:11,S0138,Android,Sales,Edge,form_started,10,False,False,False,,False,False,53
+E00332,2026-05-10 10:18:34,S0138,Android,Sales,Edge,submitted,10,False,False,True,[REDACTED],False,False,88
+E00336,2026-05-10 10:19:06,S0140,Windows Laptop,HR,Edge,ssid_seen,10,False,False,False,,False,False,5
+E00333,2026-05-10 10:19:08,S0139,iPhone,Sales,Edge,ssid_seen,10,False,False,False,,False,False,5
+E00334,2026-05-10 10:19:23,S0139,iPhone,Sales,Edge,joined_network,10,False,False,False,,False,False,15
+E00335,2026-05-10 10:19:52,S0139,iPhone,Sales,Edge,portal_loaded,10,False,False,False,,False,False,25
+E00337,2026-05-10 10:23:08,S0141,Android,Student/Guest,Firefox,ssid_seen,10,False,False,False,,False,False,5
+E00338,2026-05-10 10:23:29,S0141,Android,Student/Guest,Firefox,joined_network,10,False,False,False,,False,False,15
+E00339,2026-05-10 10:23:54,S0141,Android,Student/Guest,Firefox,portal_loaded,10,False,False,False,,False,False,25
+E00345,2026-05-10 10:24:01,S0143,Android,Finance,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00340,2026-05-10 10:24:04,S0142,Windows Laptop,Sales,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00346,2026-05-10 10:24:24,S0143,Android,Finance,Safari,joined_network,10,False,False,False,,False,False,15
+E00341,2026-05-10 10:24:29,S0142,Windows Laptop,Sales,Chrome,joined_network,10,False,False,False,,False,False,15
+E00347,2026-05-10 10:24:50,S0143,Android,Finance,Safari,portal_loaded,10,False,False,False,,False,False,25
+E00342,2026-05-10 10:24:52,S0142,Windows Laptop,Sales,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00343,2026-05-10 10:25:04,S0142,Windows Laptop,Sales,Chrome,form_started,10,False,False,False,,False,False,45
+E00348,2026-05-10 10:25:10,S0144,Android,IT,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00344,2026-05-10 10:25:23,S0142,Windows Laptop,Sales,Chrome,submitted,10,False,False,True,[REDACTED],False,False,80
+E00349,2026-05-10 10:25:32,S0144,Android,IT,Safari,joined_network,10,False,False,False,,False,False,15
+E00350,2026-05-10 10:25:54,S0144,Android,IT,Safari,portal_loaded,10,False,False,False,,False,False,25
+E00351,2026-05-10 10:29:05,S0145,Windows Laptop,Student/Guest,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00352,2026-05-10 10:29:29,S0145,Windows Laptop,Student/Guest,Chrome,joined_network,10,False,False,False,,False,False,15
+E00353,2026-05-10 10:29:52,S0145,Windows Laptop,Student/Guest,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00354,2026-05-10 10:30:06,S0146,Windows Laptop,Sales,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00361,2026-05-10 10:30:06,S0148,iPhone,Operations,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00358,2026-05-10 10:30:14,S0147,iPhone,Student/Guest,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00355,2026-05-10 10:30:21,S0146,Windows Laptop,Sales,Chrome,joined_network,10,False,False,False,,False,False,15
+E00359,2026-05-10 10:30:28,S0147,iPhone,Student/Guest,Safari,joined_network,10,False,False,False,,False,False,15
+E00356,2026-05-10 10:30:48,S0146,Windows Laptop,Sales,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00360,2026-05-10 10:30:54,S0147,iPhone,Student/Guest,Safari,portal_loaded,10,False,False,False,,False,False,25
+E00357,2026-05-10 10:31:01,S0146,Windows Laptop,Sales,Chrome,form_started,10,False,False,False,,False,False,45
+E00362,2026-05-10 10:31:11,S0149,Windows Laptop,Student/Guest,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00363,2026-05-10 10:31:26,S0149,Windows Laptop,Student/Guest,Chrome,joined_network,10,False,False,False,,False,False,15
+E00364,2026-05-10 10:31:51,S0149,Windows Laptop,Student/Guest,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00370,2026-05-10 10:32:00,S0151,Android,Student/Guest,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00365,2026-05-10 10:32:01,S0149,Windows Laptop,Student/Guest,Chrome,form_started,10,False,False,False,,False,False,45
+E00367,2026-05-10 10:32:04,S0150,MacBook,Student/Guest,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00368,2026-05-10 10:32:21,S0150,MacBook,Student/Guest,Chrome,joined_network,10,False,False,False,,False,False,15
+E00366,2026-05-10 10:32:33,S0149,Windows Laptop,Student/Guest,Chrome,submitted,10,False,False,True,[REDACTED],False,False,80
+E00369,2026-05-10 10:32:52,S0150,MacBook,Student/Guest,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00371,2026-05-10 10:34:03,S0152,iPad,Sales,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00372,2026-05-10 10:34:28,S0152,iPad,Sales,Chrome,joined_network,10,False,False,False,,False,False,15
+E00373,2026-05-10 10:34:53,S0152,iPad,Sales,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00375,2026-05-10 10:35:11,S0153,MacBook,Operations,Edge,ssid_seen,10,False,False,False,,False,False,5
+E00374,2026-05-10 10:35:14,S0152,iPad,Sales,Chrome,reported_suspicious,10,False,False,False,,False,True,0
+E00376,2026-05-10 10:36:00,S0154,Windows Laptop,Student/Guest,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00377,2026-05-10 10:36:02,S0155,Windows Laptop,HR,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00378,2026-05-10 10:37:03,S0156,iPhone,Sales,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00380,2026-05-10 10:40:03,S0158,Android,Operations,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00379,2026-05-10 10:40:09,S0157,iPhone,Operations,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00384,2026-05-10 10:41:00,S0160,Windows Laptop,Operations,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00381,2026-05-10 10:41:03,S0159,iPhone,HR,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00385,2026-05-10 10:41:22,S0160,Windows Laptop,Operations,Safari,joined_network,10,False,False,False,,False,False,15
+E00382,2026-05-10 10:41:30,S0159,iPhone,HR,Chrome,joined_network,10,False,False,False,,False,False,15
+E00386,2026-05-10 10:41:50,S0160,Windows Laptop,Operations,Safari,portal_loaded,10,False,False,False,,False,False,25
+E00383,2026-05-10 10:41:54,S0159,iPhone,HR,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00387,2026-05-10 10:42:06,S0161,iPhone,Student/Guest,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00388,2026-05-10 10:42:25,S0161,iPhone,Student/Guest,Safari,joined_network,10,False,False,False,,False,False,15
+E00389,2026-05-10 10:42:53,S0161,iPhone,Student/Guest,Safari,portal_loaded,10,False,False,False,,False,False,25
+E00390,2026-05-10 10:43:11,S0161,iPhone,Student/Guest,Safari,form_started,10,False,False,False,,False,False,53
+E00391,2026-05-10 10:45:09,S0162,MacBook,Student/Guest,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00392,2026-05-10 10:45:12,S0163,Windows Laptop,Operations,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00393,2026-05-10 10:47:05,S0164,MacBook,Sales,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00402,2026-05-10 10:49:04,S0167,Windows Laptop,Student/Guest,Edge,ssid_seen,10,False,False,False,,False,False,5
+E00394,2026-05-10 10:49:07,S0165,Windows Laptop,Finance,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00399,2026-05-10 10:49:12,S0166,Android,Operations,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00400,2026-05-10 10:49:21,S0166,Android,Operations,Chrome,joined_network,10,False,False,False,,False,False,15
+E00395,2026-05-10 10:49:29,S0165,Windows Laptop,Finance,Safari,joined_network,10,False,False,False,,False,False,15
+E00401,2026-05-10 10:49:40,S0166,Android,Operations,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00396,2026-05-10 10:49:47,S0165,Windows Laptop,Finance,Safari,portal_loaded,10,False,False,False,,False,False,25
+E00397,2026-05-10 10:50:07,S0165,Windows Laptop,Finance,Safari,form_started,10,False,False,False,,False,False,45
+E00398,2026-05-10 10:50:28,S0165,Windows Laptop,Finance,Safari,submitted,10,False,False,True,[REDACTED],False,False,80
+E00403,2026-05-10 10:53:13,S0168,iPad,Sales,Firefox,ssid_seen,10,False,False,False,,False,False,5
+E00404,2026-05-10 10:53:20,S0168,iPad,Sales,Firefox,joined_network,10,False,False,False,,False,False,15
+E00405,2026-05-10 10:54:11,S0169,Windows Laptop,Student/Guest,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00406,2026-05-10 10:55:08,S0170,Android,Operations,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00407,2026-05-10 10:55:23,S0170,Android,Operations,Chrome,joined_network,10,False,False,False,,False,False,15
+E00408,2026-05-10 10:55:51,S0170,Android,Operations,Chrome,portal_loaded,10,False,False,False,,False,False,25
+E00409,2026-05-10 10:56:14,S0171,Windows Laptop,Finance,Safari,ssid_seen,10,False,False,False,,False,False,5
+E00413,2026-05-10 10:58:02,S0173,Windows Laptop,Sales,Chrome,ssid_seen,10,False,False,False,,False,False,5
+E00410,2026-05-10 10:58:13,S0172,iPhone,Operations,Firefox,ssid_seen,10,False,False,False,,False,False,5
+E00411,2026-05-10 10:58:23,S0172,iPhone,Operations,Firefox,joined_network,10,False,False,False,,False,False,15
+E00412,2026-05-10 10:58:52,S0172,iPhone,Operations,Firefox,portal_loaded,10,False,False,False,,False,False,25
+E00414,2026-05-10 11:00:07,S0174,Android,Student/Guest,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00417,2026-05-10 11:00:09,S0175,MacBook,Operations,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00415,2026-05-10 11:00:24,S0174,Android,Student/Guest,Safari,joined_network,11,True,False,False,,False,False,21
+E00418,2026-05-10 11:00:27,S0175,MacBook,Operations,Chrome,joined_network,11,True,False,False,,False,False,21
+E00416,2026-05-10 11:00:44,S0174,Android,Student/Guest,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00419,2026-05-10 11:00:54,S0175,MacBook,Operations,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00420,2026-05-10 11:01:00,S0176,Android,Finance,Edge,ssid_seen,11,True,False,False,,False,False,5
+E00421,2026-05-10 11:01:28,S0176,Android,Finance,Edge,joined_network,11,True,False,False,,False,False,21
+E00422,2026-05-10 11:01:40,S0176,Android,Finance,Edge,portal_loaded,11,True,False,False,,False,False,31
+E00426,2026-05-10 11:02:02,S0177,Windows Laptop,Student/Guest,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00423,2026-05-10 11:02:10,S0176,Android,Finance,Edge,form_started,11,True,False,False,,False,False,53
+E00424,2026-05-10 11:02:30,S0176,Android,Finance,Edge,submitted,11,True,False,True,[REDACTED],False,False,94
+E00425,2026-05-10 11:02:53,S0176,Android,Finance,Edge,reported_suspicious,11,True,False,False,,False,True,0
+E00431,2026-05-10 11:03:03,S0179,iPhone,Finance,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00427,2026-05-10 11:03:08,S0178,iPhone,Operations,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00436,2026-05-10 11:03:11,S0180,iPhone,Finance,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00432,2026-05-10 11:03:20,S0179,iPhone,Finance,Chrome,joined_network,11,True,False,False,,False,False,21
+E00437,2026-05-10 11:03:28,S0180,iPhone,Finance,Chrome,joined_network,11,True,False,False,,False,False,21
+E00428,2026-05-10 11:03:33,S0178,iPhone,Operations,Safari,joined_network,11,True,False,False,,False,False,21
+E00433,2026-05-10 11:03:45,S0179,iPhone,Finance,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00429,2026-05-10 11:03:46,S0178,iPhone,Operations,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00434,2026-05-10 11:04:00,S0179,iPhone,Finance,Chrome,form_started,11,True,False,False,,False,False,53
+E00440,2026-05-10 11:04:03,S0182,Chromebook,Finance,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00430,2026-05-10 11:04:08,S0178,iPhone,Operations,Safari,form_started,11,True,False,False,,False,False,53
+E00438,2026-05-10 11:04:13,S0181,Android,Finance,Edge,ssid_seen,11,True,False,False,,False,False,5
+E00435,2026-05-10 11:04:24,S0179,iPhone,Finance,Chrome,submitted,11,True,False,True,[REDACTED],False,False,94
+E00441,2026-05-10 11:04:24,S0182,Chromebook,Finance,Chrome,joined_network,11,True,False,False,,False,False,21
+E00439,2026-05-10 11:04:29,S0181,Android,Finance,Edge,joined_network,11,True,False,False,,False,False,21
+E00442,2026-05-10 11:05:01,S0183,Android,HR,Firefox,ssid_seen,11,True,False,False,,False,False,5
+E00443,2026-05-10 11:05:27,S0183,Android,HR,Firefox,joined_network,11,True,False,False,,False,False,21
+E00444,2026-05-10 11:07:03,S0184,Windows Laptop,Operations,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00445,2026-05-10 11:07:20,S0184,Windows Laptop,Operations,Chrome,joined_network,11,True,False,False,,False,False,21
+E00446,2026-05-10 11:08:04,S0185,iPhone,Operations,Firefox,ssid_seen,11,True,False,False,,False,False,5
+E00447,2026-05-10 11:08:24,S0185,iPhone,Operations,Firefox,joined_network,11,True,False,False,,False,False,21
+E00448,2026-05-10 11:08:52,S0185,iPhone,Operations,Firefox,portal_loaded,11,True,False,False,,False,False,31
+E00449,2026-05-10 11:09:12,S0186,iPhone,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00450,2026-05-10 11:09:33,S0186,iPhone,IT,Chrome,joined_network,11,True,False,False,,False,False,21
+E00451,2026-05-10 11:09:45,S0186,iPhone,IT,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00453,2026-05-10 11:10:01,S0187,Chromebook,Operations,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00452,2026-05-10 11:10:05,S0186,iPhone,IT,Chrome,reported_suspicious,11,True,False,False,,False,True,0
+E00454,2026-05-10 11:10:07,S0188,iPad,Operations,Edge,ssid_seen,11,True,False,False,,False,False,5
+E00455,2026-05-10 11:11:07,S0189,Android,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00456,2026-05-10 11:11:33,S0189,Android,IT,Chrome,joined_network,11,True,False,False,,False,False,21
+E00457,2026-05-10 11:11:40,S0189,Android,IT,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00458,2026-05-10 11:12:07,S0190,iPhone,Finance,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00459,2026-05-10 11:12:33,S0190,iPhone,Finance,Chrome,joined_network,11,True,False,False,,False,False,21
+E00460,2026-05-10 11:12:44,S0190,iPhone,Finance,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00461,2026-05-10 11:13:12,S0191,Windows Laptop,IT,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00462,2026-05-10 11:14:09,S0192,Windows Laptop,Operations,Edge,ssid_seen,11,True,False,False,,False,False,5
+E00463,2026-05-10 11:14:30,S0192,Windows Laptop,Operations,Edge,joined_network,11,True,False,False,,False,False,21
+E00464,2026-05-10 11:14:50,S0192,Windows Laptop,Operations,Edge,portal_loaded,11,True,False,False,,False,False,31
+E00465,2026-05-10 11:15:00,S0193,MacBook,Finance,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00468,2026-05-10 11:15:06,S0194,Windows Laptop,Finance,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00470,2026-05-10 11:15:08,S0195,Windows Laptop,Student/Guest,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00466,2026-05-10 11:15:23,S0193,MacBook,Finance,Safari,joined_network,11,True,False,False,,False,False,21
+E00471,2026-05-10 11:15:26,S0195,Windows Laptop,Student/Guest,Safari,joined_network,11,True,False,False,,False,False,21
+E00469,2026-05-10 11:15:29,S0194,Windows Laptop,Finance,Safari,joined_network,11,True,False,False,,False,False,21
+E00472,2026-05-10 11:15:40,S0195,Windows Laptop,Student/Guest,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00467,2026-05-10 11:15:50,S0193,MacBook,Finance,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00473,2026-05-10 11:16:13,S0196,Android,HR,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00474,2026-05-10 11:16:26,S0196,Android,HR,Chrome,joined_network,11,True,False,False,,False,False,21
+E00475,2026-05-10 11:16:49,S0196,Android,HR,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00476,2026-05-10 11:17:06,S0196,Android,HR,Chrome,form_started,11,True,False,False,,False,False,53
+E00478,2026-05-10 11:17:14,S0197,Android,Finance,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00479,2026-05-10 11:17:28,S0197,Android,Finance,Chrome,joined_network,11,True,False,False,,False,False,21
+E00477,2026-05-10 11:17:33,S0196,Android,HR,Chrome,submitted,11,True,False,True,[REDACTED],False,False,94
+E00480,2026-05-10 11:17:47,S0197,Android,Finance,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00481,2026-05-10 11:18:00,S0197,Android,Finance,Chrome,form_started,11,True,False,False,,False,False,53
+E00483,2026-05-10 11:18:13,S0198,MacBook,Sales,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00484,2026-05-10 11:18:29,S0198,MacBook,Sales,Safari,joined_network,11,True,False,False,,False,False,21
+E00482,2026-05-10 11:18:32,S0197,Android,Finance,Chrome,submitted,11,True,False,True,[REDACTED],False,False,94
+E00485,2026-05-10 11:20:05,S0199,iPhone,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00486,2026-05-10 11:21:02,S0200,Android,Operations,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00492,2026-05-10 11:23:03,S0202,Android,HR,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00487,2026-05-10 11:23:08,S0201,Windows Laptop,IT,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00493,2026-05-10 11:23:21,S0202,Android,HR,Chrome,joined_network,11,True,False,False,,False,False,21
+E00488,2026-05-10 11:23:26,S0201,Windows Laptop,IT,Safari,joined_network,11,True,False,False,,False,False,21
+E00489,2026-05-10 11:23:53,S0201,Windows Laptop,IT,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00494,2026-05-10 11:23:54,S0202,Android,HR,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00490,2026-05-10 11:24:02,S0201,Windows Laptop,IT,Safari,form_started,11,True,False,False,,False,False,45
+E00491,2026-05-10 11:24:27,S0201,Windows Laptop,IT,Safari,submitted,11,True,False,True,[REDACTED],False,False,86
+E00500,2026-05-10 11:26:05,S0204,iPad,Sales,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00495,2026-05-10 11:26:08,S0203,iPhone,Sales,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00496,2026-05-10 11:26:22,S0203,iPhone,Sales,Chrome,joined_network,11,True,False,False,,False,False,21
+E00497,2026-05-10 11:26:51,S0203,iPhone,Sales,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00498,2026-05-10 11:27:04,S0203,iPhone,Sales,Chrome,form_started,11,True,False,False,,False,False,53
+E00499,2026-05-10 11:27:30,S0203,iPhone,Sales,Chrome,submitted,11,True,False,True,[REDACTED],False,False,94
+E00501,2026-05-10 11:28:07,S0205,iPhone,Sales,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00502,2026-05-10 11:28:24,S0205,iPhone,Sales,Safari,joined_network,11,True,False,False,,False,False,21
+E00503,2026-05-10 11:28:49,S0205,iPhone,Sales,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00504,2026-05-10 11:30:06,S0206,Windows Laptop,Sales,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00508,2026-05-10 11:31:04,S0208,MacBook,Operations,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00505,2026-05-10 11:31:05,S0207,iPhone,Sales,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00506,2026-05-10 11:31:30,S0207,iPhone,Sales,Safari,joined_network,11,True,False,False,,False,False,21
+E00507,2026-05-10 11:31:53,S0207,iPhone,Sales,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00509,2026-05-10 11:32:05,S0209,iPhone,Operations,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00510,2026-05-10 11:33:00,S0210,iPhone,Finance,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00511,2026-05-10 11:33:23,S0210,iPhone,Finance,Safari,joined_network,11,True,False,False,,False,False,21
+E00512,2026-05-10 11:33:45,S0210,iPhone,Finance,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00513,2026-05-10 11:34:03,S0210,iPhone,Finance,Safari,form_started,11,True,False,False,,False,False,53
+E00515,2026-05-10 11:34:08,S0211,Android,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00514,2026-05-10 11:34:27,S0210,iPhone,Finance,Safari,submitted,11,True,False,True,[REDACTED],False,False,94
+E00516,2026-05-10 11:35:01,S0212,Windows Laptop,Finance,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00517,2026-05-10 11:35:23,S0212,Windows Laptop,Finance,Chrome,joined_network,11,True,False,False,,False,False,21
+E00518,2026-05-10 11:38:06,S0213,MacBook,Finance,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00519,2026-05-10 11:38:28,S0213,MacBook,Finance,Chrome,joined_network,11,True,False,False,,False,False,21
+E00520,2026-05-10 11:38:53,S0213,MacBook,Finance,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00521,2026-05-10 11:39:01,S0213,MacBook,Finance,Chrome,form_started,11,True,False,False,,False,False,45
+E00523,2026-05-10 11:39:04,S0214,Windows Laptop,Sales,Edge,ssid_seen,11,True,False,False,,False,False,5
+E00526,2026-05-10 11:39:14,S0215,Chromebook,Student/Guest,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00524,2026-05-10 11:39:30,S0214,Windows Laptop,Sales,Edge,joined_network,11,True,False,False,,False,False,21
+E00522,2026-05-10 11:39:34,S0213,MacBook,Finance,Chrome,submitted,11,True,False,True,[REDACTED],False,False,86
+E00525,2026-05-10 11:39:42,S0214,Windows Laptop,Sales,Edge,portal_loaded,11,True,False,False,,False,False,31
+E00527,2026-05-10 11:41:04,S0216,Android,Operations,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00528,2026-05-10 11:41:29,S0216,Android,Operations,Safari,joined_network,11,True,False,False,,False,False,21
+E00529,2026-05-10 11:43:07,S0217,Android,Sales,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00530,2026-05-10 11:43:26,S0217,Android,Sales,Safari,joined_network,11,True,False,False,,False,False,21
+E00531,2026-05-10 11:43:47,S0217,Android,Sales,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00532,2026-05-10 11:44:04,S0218,Windows Laptop,Student/Guest,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00533,2026-05-10 11:44:30,S0218,Windows Laptop,Student/Guest,Chrome,joined_network,11,True,False,False,,False,False,21
+E00534,2026-05-10 11:44:53,S0218,Windows Laptop,Student/Guest,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00535,2026-05-10 11:45:13,S0219,Android,IT,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00539,2026-05-10 11:46:03,S0221,Windows Laptop,Operations,Edge,ssid_seen,11,True,False,False,,False,False,5
+E00536,2026-05-10 11:46:04,S0220,Windows Laptop,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00543,2026-05-10 11:46:14,S0222,iPhone,Finance,Firefox,ssid_seen,11,True,False,False,,False,False,5
+E00540,2026-05-10 11:46:20,S0221,Windows Laptop,Operations,Edge,joined_network,11,True,False,False,,False,False,21
+E00544,2026-05-10 11:46:20,S0222,iPhone,Finance,Firefox,joined_network,11,True,False,False,,False,False,21
+E00537,2026-05-10 11:46:34,S0220,Windows Laptop,IT,Chrome,joined_network,11,True,False,False,,False,False,21
+E00538,2026-05-10 11:46:51,S0220,Windows Laptop,IT,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00545,2026-05-10 11:46:53,S0222,iPhone,Finance,Firefox,portal_loaded,11,True,False,False,,False,False,31
+E00541,2026-05-10 11:46:54,S0221,Windows Laptop,Operations,Edge,portal_loaded,11,True,False,False,,False,False,31
+E00546,2026-05-10 11:47:04,S0223,iPhone,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00542,2026-05-10 11:47:14,S0221,Windows Laptop,Operations,Edge,form_started,11,True,False,False,,False,False,45
+E00547,2026-05-10 11:47:27,S0223,iPhone,IT,Chrome,joined_network,11,True,False,False,,False,False,21
+E00548,2026-05-10 11:47:46,S0223,iPhone,IT,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00549,2026-05-10 11:49:10,S0224,Windows Laptop,Student/Guest,Firefox,ssid_seen,11,True,False,False,,False,False,5
+E00552,2026-05-10 11:49:13,S0225,Android,Operations,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00550,2026-05-10 11:49:25,S0224,Windows Laptop,Student/Guest,Firefox,joined_network,11,True,False,False,,False,False,21
+E00553,2026-05-10 11:49:26,S0225,Android,Operations,Safari,joined_network,11,True,False,False,,False,False,21
+E00551,2026-05-10 11:49:44,S0224,Windows Laptop,Student/Guest,Firefox,portal_loaded,11,True,False,False,,False,False,31
+E00554,2026-05-10 11:49:46,S0225,Android,Operations,Safari,portal_loaded,11,True,False,False,,False,False,31
+E00558,2026-05-10 11:50:00,S0227,iPhone,Sales,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00563,2026-05-10 11:50:00,S0228,Android,Operations,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00557,2026-05-10 11:50:02,S0226,iPhone,IT,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00555,2026-05-10 11:50:07,S0225,Android,Operations,Safari,form_started,11,True,False,False,,False,False,53
+E00564,2026-05-10 11:50:22,S0228,Android,Operations,Safari,joined_network,11,True,False,False,,False,False,21
+E00559,2026-05-10 11:50:23,S0227,iPhone,Sales,Chrome,joined_network,11,True,False,False,,False,False,21
+E00556,2026-05-10 11:50:32,S0225,Android,Operations,Safari,submitted,11,True,False,True,[REDACTED],False,False,94
+E00560,2026-05-10 11:50:46,S0227,iPhone,Sales,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00565,2026-05-10 11:51:04,S0229,Windows Laptop,Sales,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00561,2026-05-10 11:51:14,S0227,iPhone,Sales,Chrome,form_started,11,True,False,False,,False,False,53
+E00566,2026-05-10 11:51:21,S0229,Windows Laptop,Sales,Chrome,joined_network,11,True,False,False,,False,False,21
+E00562,2026-05-10 11:51:25,S0227,iPhone,Sales,Chrome,submitted,11,True,False,True,[REDACTED],False,False,94
+E00567,2026-05-10 11:51:49,S0229,Windows Laptop,Sales,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00568,2026-05-10 11:53:04,S0230,Android,Student/Guest,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00572,2026-05-10 11:54:01,S0232,Windows Laptop,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00573,2026-05-10 11:54:05,S0233,iPhone,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00569,2026-05-10 11:54:06,S0231,iPhone,Operations,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00574,2026-05-10 11:54:24,S0233,iPhone,IT,Chrome,joined_network,11,True,False,False,,False,False,21
+E00570,2026-05-10 11:54:25,S0231,iPhone,Operations,Chrome,joined_network,11,True,False,False,,False,False,21
+E00571,2026-05-10 11:54:51,S0231,iPhone,Operations,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00575,2026-05-10 11:54:52,S0233,iPhone,IT,Chrome,portal_loaded,11,True,False,False,,False,False,31
+E00577,2026-05-10 11:55:00,S0234,Windows Laptop,Sales,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00576,2026-05-10 11:55:03,S0233,iPhone,IT,Chrome,reported_suspicious,11,True,False,False,,False,True,0
+E00578,2026-05-10 11:55:31,S0234,Windows Laptop,Sales,Chrome,joined_network,11,True,False,False,,False,False,21
+E00579,2026-05-10 11:56:12,S0235,iPhone,Student/Guest,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00580,2026-05-10 11:58:05,S0236,iPhone,Finance,Safari,ssid_seen,11,True,False,False,,False,False,5
+E00581,2026-05-10 11:58:13,S0237,Android,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00582,2026-05-10 11:58:32,S0237,Android,IT,Chrome,joined_network,11,True,False,False,,False,False,21
+E00583,2026-05-10 11:59:06,S0238,iPhone,IT,Chrome,ssid_seen,11,True,False,False,,False,False,5
+E00584,2026-05-10 12:00:04,S0239,Chromebook,Finance,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00585,2026-05-10 12:00:27,S0239,Chromebook,Finance,Safari,joined_network,12,True,False,False,,False,False,21
+E00586,2026-05-10 12:00:43,S0239,Chromebook,Finance,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00589,2026-05-10 12:01:07,S0240,iPad,IT,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00587,2026-05-10 12:01:11,S0239,Chromebook,Finance,Safari,form_started,12,True,False,False,,False,False,45
+E00590,2026-05-10 12:01:24,S0240,iPad,IT,Safari,joined_network,12,True,False,False,,False,False,21
+E00588,2026-05-10 12:01:34,S0239,Chromebook,Finance,Safari,submitted,12,True,False,True,[REDACTED],False,False,86
+E00591,2026-05-10 12:01:40,S0240,iPad,IT,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00592,2026-05-10 12:02:05,S0240,iPad,IT,Safari,reported_suspicious,12,True,False,False,,False,True,0
+E00593,2026-05-10 12:03:09,S0241,Android,Student/Guest,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00594,2026-05-10 12:03:29,S0241,Android,Student/Guest,Chrome,joined_network,12,True,False,False,,False,False,21
+E00595,2026-05-10 12:03:45,S0241,Android,Student/Guest,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00596,2026-05-10 12:04:08,S0241,Android,Student/Guest,Chrome,form_started,12,True,False,False,,False,False,53
+E00597,2026-05-10 12:04:30,S0241,Android,Student/Guest,Chrome,submitted,12,True,False,True,[REDACTED],False,False,94
+E00598,2026-05-10 12:05:06,S0242,Windows Laptop,HR,Edge,ssid_seen,12,True,False,False,,False,False,5
+E00599,2026-05-10 12:06:03,S0243,iPhone,Finance,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00600,2026-05-10 12:07:00,S0244,iPhone,Sales,Edge,ssid_seen,12,True,False,False,,False,False,5
+E00601,2026-05-10 12:07:08,S0245,Android,Finance,Edge,ssid_seen,12,True,False,False,,False,False,5
+E00602,2026-05-10 12:07:30,S0245,Android,Finance,Edge,joined_network,12,True,False,False,,False,False,21
+E00603,2026-05-10 12:07:41,S0245,Android,Finance,Edge,portal_loaded,12,True,False,False,,False,False,31
+E00604,2026-05-10 12:08:02,S0245,Android,Finance,Edge,form_started,12,True,False,False,,False,False,53
+E00605,2026-05-10 12:08:07,S0246,iPhone,Finance,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00608,2026-05-10 12:08:08,S0247,Android,Operations,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00606,2026-05-10 12:08:25,S0246,iPhone,Finance,Chrome,joined_network,12,True,False,False,,False,False,21
+E00609,2026-05-10 12:08:32,S0247,Android,Operations,Safari,joined_network,12,True,False,False,,False,False,21
+E00610,2026-05-10 12:08:42,S0247,Android,Operations,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00607,2026-05-10 12:08:46,S0246,iPhone,Finance,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00611,2026-05-10 12:09:03,S0247,Android,Operations,Safari,reported_suspicious,12,True,False,False,,False,True,0
+E00612,2026-05-10 12:10:02,S0248,Windows Laptop,Sales,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00613,2026-05-10 12:10:25,S0248,Windows Laptop,Sales,Chrome,joined_network,12,True,False,False,,False,False,21
+E00614,2026-05-10 12:10:41,S0248,Windows Laptop,Sales,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00615,2026-05-10 12:11:03,S0248,Windows Laptop,Sales,Chrome,reported_suspicious,12,True,False,False,,False,True,0
+E00616,2026-05-10 12:11:13,S0249,Chromebook,Operations,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00617,2026-05-10 12:11:23,S0249,Chromebook,Operations,Safari,joined_network,12,True,False,False,,False,False,21
+E00618,2026-05-10 12:11:46,S0249,Chromebook,Operations,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00619,2026-05-10 12:12:13,S0249,Chromebook,Operations,Safari,form_started,12,True,False,False,,False,False,45
+E00620,2026-05-10 12:14:09,S0250,Android,Student/Guest,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00621,2026-05-10 12:14:22,S0250,Android,Student/Guest,Chrome,joined_network,12,True,False,False,,False,False,21
+E00622,2026-05-10 12:14:44,S0250,Android,Student/Guest,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00627,2026-05-10 12:15:00,S0252,Android,Sales,Edge,ssid_seen,12,True,False,False,,False,False,5
+E00625,2026-05-10 12:15:03,S0251,iPhone,Student/Guest,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00623,2026-05-10 12:15:04,S0250,Android,Student/Guest,Chrome,form_started,12,True,False,False,,False,False,53
+E00626,2026-05-10 12:15:20,S0251,iPhone,Student/Guest,Safari,joined_network,12,True,False,False,,False,False,21
+E00624,2026-05-10 12:15:23,S0250,Android,Student/Guest,Chrome,submitted,12,True,False,True,[REDACTED],False,False,94
+E00628,2026-05-10 12:17:01,S0253,iPad,Operations,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00629,2026-05-10 12:17:26,S0253,iPad,Operations,Chrome,joined_network,12,True,False,False,,False,False,21
+E00630,2026-05-10 12:17:48,S0253,iPad,Operations,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00631,2026-05-10 12:18:01,S0253,iPad,Operations,Chrome,form_started,12,True,False,False,,False,False,45
+E00633,2026-05-10 12:18:02,S0254,Chromebook,Finance,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00634,2026-05-10 12:18:03,S0255,Android,Operations,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00636,2026-05-10 12:18:05,S0256,MacBook,HR,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00637,2026-05-10 12:18:23,S0256,MacBook,HR,Chrome,joined_network,12,True,False,False,,False,False,21
+E00632,2026-05-10 12:18:32,S0253,iPad,Operations,Chrome,submitted,12,True,False,True,[REDACTED],False,False,86
+E00635,2026-05-10 12:18:32,S0255,Android,Operations,Chrome,joined_network,12,True,False,False,,False,False,21
+E00638,2026-05-10 12:18:53,S0256,MacBook,HR,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00642,2026-05-10 12:20:00,S0258,MacBook,IT,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00651,2026-05-10 12:20:05,S0260,Android,Finance,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00639,2026-05-10 12:20:11,S0257,Chromebook,HR,Firefox,ssid_seen,12,True,False,False,,False,False,5
+E00646,2026-05-10 12:20:12,S0259,iPhone,Sales,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00640,2026-05-10 12:20:22,S0257,Chromebook,HR,Firefox,joined_network,12,True,False,False,,False,False,21
+E00647,2026-05-10 12:20:23,S0259,iPhone,Sales,Safari,joined_network,12,True,False,False,,False,False,21
+E00643,2026-05-10 12:20:30,S0258,MacBook,IT,Safari,joined_network,12,True,False,False,,False,False,21
+E00644,2026-05-10 12:20:48,S0258,MacBook,IT,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00648,2026-05-10 12:20:52,S0259,iPhone,Sales,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00641,2026-05-10 12:20:54,S0257,Chromebook,HR,Firefox,portal_loaded,12,True,False,False,,False,False,31
+E00649,2026-05-10 12:21:06,S0259,iPhone,Sales,Safari,form_started,12,True,False,False,,False,False,53
+E00645,2026-05-10 12:21:12,S0258,MacBook,IT,Safari,form_started,12,True,False,False,,False,False,45
+E00652,2026-05-10 12:21:13,S0261,iPhone,HR,Firefox,ssid_seen,12,True,False,False,,False,False,5
+E00650,2026-05-10 12:21:21,S0259,iPhone,Sales,Safari,submitted,12,True,False,True,[REDACTED],False,False,94
+E00658,2026-05-10 12:25:04,S0263,Windows Laptop,Operations,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00659,2026-05-10 12:25:09,S0264,iPad,Finance,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00653,2026-05-10 12:25:11,S0262,Android,Sales,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00654,2026-05-10 12:25:34,S0262,Android,Sales,Chrome,joined_network,12,True,False,False,,False,False,21
+E00655,2026-05-10 12:25:48,S0262,Android,Sales,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00656,2026-05-10 12:26:04,S0262,Android,Sales,Chrome,form_started,12,True,False,False,,False,False,53
+E00660,2026-05-10 12:26:07,S0265,Windows Laptop,Sales,Edge,ssid_seen,12,True,False,False,,False,False,5
+E00657,2026-05-10 12:26:23,S0262,Android,Sales,Chrome,submitted,12,True,False,True,[REDACTED],False,False,94
+E00661,2026-05-10 12:27:07,S0266,MacBook,Operations,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00663,2026-05-10 12:27:07,S0267,Windows Laptop,HR,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00662,2026-05-10 12:27:23,S0266,MacBook,Operations,Safari,joined_network,12,True,False,False,,False,False,21
+E00664,2026-05-10 12:27:33,S0267,Windows Laptop,HR,Chrome,joined_network,12,True,False,False,,False,False,21
+E00665,2026-05-10 12:27:44,S0267,Windows Laptop,HR,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00666,2026-05-10 12:28:12,S0267,Windows Laptop,HR,Chrome,form_started,12,True,False,False,,False,False,45
+E00668,2026-05-10 12:28:13,S0268,Android,IT,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00667,2026-05-10 12:28:23,S0267,Windows Laptop,HR,Chrome,submitted,12,True,False,True,[REDACTED],False,False,86
+E00669,2026-05-10 12:28:25,S0268,Android,IT,Safari,joined_network,12,True,False,False,,False,False,21
+E00670,2026-05-10 12:28:54,S0268,Android,IT,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00673,2026-05-10 12:29:05,S0269,Windows Laptop,Finance,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00671,2026-05-10 12:29:11,S0268,Android,IT,Safari,form_started,12,True,False,False,,False,False,53
+E00672,2026-05-10 12:29:21,S0268,Android,IT,Safari,submitted,12,True,False,True,[REDACTED],False,False,94
+E00674,2026-05-10 12:33:14,S0270,Windows Laptop,HR,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00675,2026-05-10 12:33:20,S0270,Windows Laptop,HR,Safari,joined_network,12,True,False,False,,False,False,21
+E00676,2026-05-10 12:33:42,S0270,Windows Laptop,HR,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00677,2026-05-10 12:34:02,S0270,Windows Laptop,HR,Safari,form_started,12,True,False,False,,False,False,45
+E00678,2026-05-10 12:34:11,S0271,iPhone,Finance,Edge,ssid_seen,12,True,False,False,,False,False,5
+E00679,2026-05-10 12:34:23,S0271,iPhone,Finance,Edge,joined_network,12,True,False,False,,False,False,21
+E00680,2026-05-10 12:34:48,S0271,iPhone,Finance,Edge,portal_loaded,12,True,False,False,,False,False,31
+E00683,2026-05-10 12:35:10,S0272,iPhone,Finance,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00681,2026-05-10 12:35:14,S0271,iPhone,Finance,Edge,form_started,12,True,False,False,,False,False,53
+E00684,2026-05-10 12:35:21,S0272,iPhone,Finance,Safari,joined_network,12,True,False,False,,False,False,21
+E00682,2026-05-10 12:35:30,S0271,iPhone,Finance,Edge,submitted,12,True,False,True,[REDACTED],False,False,94
+E00685,2026-05-10 12:35:40,S0272,iPhone,Finance,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00691,2026-05-10 12:36:00,S0274,MacBook,Student/Guest,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00688,2026-05-10 12:36:01,S0273,iPhone,Operations,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00686,2026-05-10 12:36:13,S0272,iPhone,Finance,Safari,form_started,12,True,False,False,,False,False,53
+E00689,2026-05-10 12:36:27,S0273,iPhone,Operations,Chrome,joined_network,12,True,False,False,,False,False,21
+E00687,2026-05-10 12:36:34,S0272,iPhone,Finance,Safari,submitted,12,True,False,True,[REDACTED],False,False,94
+E00690,2026-05-10 12:36:50,S0273,iPhone,Operations,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00692,2026-05-10 12:39:10,S0275,iPhone,Student/Guest,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00693,2026-05-10 12:39:28,S0275,iPhone,Student/Guest,Chrome,joined_network,12,True,False,False,,False,False,21
+E00694,2026-05-10 12:39:48,S0275,iPhone,Student/Guest,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00695,2026-05-10 12:40:05,S0275,iPhone,Student/Guest,Chrome,form_started,12,True,False,False,,False,False,53
+E00696,2026-05-10 12:41:06,S0276,Windows Laptop,Student/Guest,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00697,2026-05-10 12:41:29,S0276,Windows Laptop,Student/Guest,Safari,joined_network,12,True,False,False,,False,False,21
+E00698,2026-05-10 12:41:54,S0276,Windows Laptop,Student/Guest,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00699,2026-05-10 12:42:03,S0277,MacBook,Sales,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00700,2026-05-10 12:46:05,S0278,iPad,Student/Guest,Firefox,ssid_seen,12,True,False,False,,False,False,5
+E00701,2026-05-10 12:46:09,S0279,Chromebook,IT,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00702,2026-05-10 12:47:09,S0280,iPhone,HR,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00703,2026-05-10 12:47:13,S0281,MacBook,IT,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00704,2026-05-10 12:48:00,S0282,iPhone,HR,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00710,2026-05-10 12:50:03,S0284,Android,Finance,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00705,2026-05-10 12:50:05,S0283,Windows Laptop,Operations,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00711,2026-05-10 12:50:11,S0285,Android,HR,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00712,2026-05-10 12:50:20,S0285,Android,HR,Chrome,joined_network,12,True,False,False,,False,False,21
+E00706,2026-05-10 12:50:32,S0283,Windows Laptop,Operations,Chrome,joined_network,12,True,False,False,,False,False,21
+E00707,2026-05-10 12:50:54,S0283,Windows Laptop,Operations,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00716,2026-05-10 12:51:06,S0287,iPhone,Student/Guest,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00708,2026-05-10 12:51:07,S0283,Windows Laptop,Operations,Chrome,form_started,12,True,False,False,,False,False,45
+E00713,2026-05-10 12:51:13,S0286,Windows Laptop,Operations,Firefox,ssid_seen,12,True,False,False,,False,False,5
+E00717,2026-05-10 12:51:20,S0287,iPhone,Student/Guest,Chrome,joined_network,12,True,False,False,,False,False,21
+E00709,2026-05-10 12:51:25,S0283,Windows Laptop,Operations,Chrome,submitted,12,True,False,True,[REDACTED],False,False,86
+E00714,2026-05-10 12:51:31,S0286,Windows Laptop,Operations,Firefox,joined_network,12,True,False,False,,False,False,21
+E00715,2026-05-10 12:51:52,S0286,Windows Laptop,Operations,Firefox,portal_loaded,12,True,False,False,,False,False,31
+E00718,2026-05-10 12:51:54,S0287,iPhone,Student/Guest,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00719,2026-05-10 12:52:02,S0288,iPhone,Finance,Firefox,ssid_seen,12,True,False,False,,False,False,5
+E00722,2026-05-10 12:52:07,S0289,Chromebook,Sales,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00720,2026-05-10 12:52:23,S0288,iPhone,Finance,Firefox,joined_network,12,True,False,False,,False,False,21
+E00723,2026-05-10 12:52:32,S0289,Chromebook,Sales,Chrome,joined_network,12,True,False,False,,False,False,21
+E00721,2026-05-10 12:52:50,S0288,iPhone,Finance,Firefox,portal_loaded,12,True,False,False,,False,False,31
+E00724,2026-05-10 12:52:50,S0289,Chromebook,Sales,Chrome,portal_loaded,12,True,False,False,,False,False,31
+E00727,2026-05-10 12:53:03,S0290,Android,Finance,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00725,2026-05-10 12:53:07,S0289,Chromebook,Sales,Chrome,form_started,12,True,False,False,,False,False,45
+E00726,2026-05-10 12:53:22,S0289,Chromebook,Sales,Chrome,submitted,12,True,False,True,[REDACTED],False,False,86
+E00728,2026-05-10 12:53:25,S0290,Android,Finance,Safari,joined_network,12,True,False,False,,False,False,21
+E00729,2026-05-10 12:53:41,S0290,Android,Finance,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00730,2026-05-10 12:55:11,S0291,iPhone,IT,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00733,2026-05-10 12:55:14,S0292,iPhone,IT,Safari,ssid_seen,12,True,False,False,,False,False,5
+E00731,2026-05-10 12:55:22,S0291,iPhone,IT,Safari,joined_network,12,True,False,False,,False,False,21
+E00732,2026-05-10 12:55:42,S0291,iPhone,IT,Safari,portal_loaded,12,True,False,False,,False,False,31
+E00734,2026-05-10 12:56:14,S0293,Windows Laptop,Student/Guest,Firefox,ssid_seen,12,True,False,False,,False,False,5
+E00735,2026-05-10 12:58:14,S0294,MacBook,Operations,Chrome,ssid_seen,12,True,False,False,,False,False,5
+E00736,2026-05-10 13:01:12,S0295,Windows Laptop,Sales,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00741,2026-05-10 13:01:14,S0296,Windows Laptop,HR,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00742,2026-05-10 13:01:24,S0296,Windows Laptop,HR,Safari,joined_network,13,True,False,False,,False,False,21
+E00737,2026-05-10 13:01:29,S0295,Windows Laptop,Sales,Chrome,joined_network,13,True,False,False,,False,False,21
+E00738,2026-05-10 13:01:42,S0295,Windows Laptop,Sales,Chrome,portal_loaded,13,True,False,False,,False,False,31
+E00743,2026-05-10 13:01:52,S0296,Windows Laptop,HR,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00745,2026-05-10 13:02:01,S0297,iPad,Student/Guest,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00739,2026-05-10 13:02:03,S0295,Windows Laptop,Sales,Chrome,form_started,13,True,False,False,,False,False,45
+E00744,2026-05-10 13:02:03,S0296,Windows Laptop,HR,Safari,reported_suspicious,13,True,False,False,,False,True,0
+E00740,2026-05-10 13:02:27,S0295,Windows Laptop,Sales,Chrome,submitted,13,True,False,True,[REDACTED],False,False,86
+E00746,2026-05-10 13:02:30,S0297,iPad,Student/Guest,Edge,joined_network,13,True,False,False,,False,False,21
+E00747,2026-05-10 13:02:44,S0297,iPad,Student/Guest,Edge,portal_loaded,13,True,False,False,,False,False,31
+E00748,2026-05-10 13:03:01,S0298,Chromebook,HR,Firefox,ssid_seen,13,True,False,False,,False,False,5
+E00751,2026-05-10 13:04:08,S0300,Windows Laptop,Operations,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00749,2026-05-10 13:04:11,S0299,iPhone,Sales,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00750,2026-05-10 13:04:27,S0299,iPhone,Sales,Edge,joined_network,13,True,False,False,,False,False,21
+E00752,2026-05-10 13:09:07,S0301,Android,HR,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00753,2026-05-10 13:09:31,S0301,Android,HR,Safari,joined_network,13,True,False,False,,False,False,21
+E00754,2026-05-10 13:10:07,S0302,Windows Laptop,Operations,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00755,2026-05-10 13:10:29,S0302,Windows Laptop,Operations,Safari,joined_network,13,True,False,False,,False,False,21
+E00758,2026-05-10 13:11:08,S0304,Windows Laptop,Student/Guest,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00756,2026-05-10 13:11:10,S0303,iPhone,Operations,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00757,2026-05-10 13:11:29,S0303,iPhone,Operations,Edge,joined_network,13,True,False,False,,False,False,21
+E00759,2026-05-10 13:11:33,S0304,Windows Laptop,Student/Guest,Safari,joined_network,13,True,False,False,,False,False,21
+E00760,2026-05-10 13:11:54,S0304,Windows Laptop,Student/Guest,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00761,2026-05-10 13:12:10,S0305,Android,Student/Guest,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00766,2026-05-10 13:13:01,S0307,Windows Laptop,Finance,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00762,2026-05-10 13:13:10,S0306,Windows Laptop,HR,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00767,2026-05-10 13:13:22,S0307,Windows Laptop,Finance,Safari,joined_network,13,True,False,False,,False,False,21
+E00763,2026-05-10 13:13:34,S0306,Windows Laptop,HR,Safari,joined_network,13,True,False,False,,False,False,21
+E00764,2026-05-10 13:13:40,S0306,Windows Laptop,HR,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00768,2026-05-10 13:13:45,S0307,Windows Laptop,Finance,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00765,2026-05-10 13:14:01,S0306,Windows Laptop,HR,Safari,form_started,13,True,False,False,,False,False,45
+E00769,2026-05-10 13:14:02,S0307,Windows Laptop,Finance,Safari,form_started,13,True,False,False,,False,False,45
+E00770,2026-05-10 13:15:03,S0308,iPhone,Sales,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00771,2026-05-10 13:15:30,S0308,iPhone,Sales,Chrome,joined_network,13,True,False,False,,False,False,21
+E00772,2026-05-10 13:15:48,S0308,iPhone,Sales,Chrome,portal_loaded,13,True,False,False,,False,False,31
+E00773,2026-05-10 13:16:06,S0308,iPhone,Sales,Chrome,form_started,13,True,False,False,,False,False,53
+E00774,2026-05-10 13:16:32,S0308,iPhone,Sales,Chrome,submitted,13,True,False,True,[REDACTED],False,False,94
+E00775,2026-05-10 13:17:11,S0309,Windows Laptop,Student/Guest,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00776,2026-05-10 13:20:13,S0310,Android,Sales,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00777,2026-05-10 13:20:24,S0310,Android,Sales,Safari,joined_network,13,True,False,False,,False,False,21
+E00778,2026-05-10 13:20:44,S0310,Android,Sales,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00779,2026-05-10 13:22:10,S0311,Android,HR,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00780,2026-05-10 13:22:32,S0311,Android,HR,Safari,joined_network,13,True,False,False,,False,False,21
+E00781,2026-05-10 13:23:11,S0312,iPad,Finance,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00782,2026-05-10 13:25:07,S0313,iPhone,Student/Guest,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00783,2026-05-10 13:25:34,S0313,iPhone,Student/Guest,Safari,joined_network,13,True,False,False,,False,False,21
+E00784,2026-05-10 13:25:50,S0313,iPhone,Student/Guest,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00786,2026-05-10 13:29:06,S0315,Android,Operations,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00785,2026-05-10 13:29:13,S0314,iPhone,Operations,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00787,2026-05-10 13:29:28,S0315,Android,Operations,Chrome,joined_network,13,True,False,False,,False,False,21
+E00788,2026-05-10 13:29:43,S0315,Android,Operations,Chrome,portal_loaded,13,True,False,False,,False,False,31
+E00789,2026-05-10 13:31:04,S0316,iPhone,IT,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00791,2026-05-10 13:31:11,S0318,Android,Sales,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00790,2026-05-10 13:31:12,S0317,Android,Student/Guest,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00792,2026-05-10 13:31:31,S0318,Android,Sales,Edge,joined_network,13,True,False,False,,False,False,21
+E00793,2026-05-10 13:31:53,S0318,Android,Sales,Edge,portal_loaded,13,True,False,False,,False,False,31
+E00799,2026-05-10 13:32:07,S0320,Windows Laptop,HR,Firefox,ssid_seen,13,True,False,False,,False,False,5
+E00794,2026-05-10 13:32:10,S0318,Android,Sales,Edge,form_started,13,True,False,False,,False,False,53
+E00796,2026-05-10 13:32:13,S0319,iPhone,Student/Guest,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00797,2026-05-10 13:32:24,S0319,iPhone,Student/Guest,Safari,joined_network,13,True,False,False,,False,False,21
+E00800,2026-05-10 13:32:27,S0320,Windows Laptop,HR,Firefox,joined_network,13,True,False,False,,False,False,21
+E00795,2026-05-10 13:32:29,S0318,Android,Sales,Edge,submitted,13,True,False,True,[REDACTED],False,False,94
+E00798,2026-05-10 13:32:41,S0319,iPhone,Student/Guest,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00801,2026-05-10 13:32:52,S0320,Windows Laptop,HR,Firefox,portal_loaded,13,True,False,False,,False,False,31
+E00802,2026-05-10 13:33:02,S0320,Windows Laptop,HR,Firefox,form_started,13,True,False,False,,False,False,45
+E00804,2026-05-10 13:33:09,S0321,iPhone,HR,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00813,2026-05-10 13:33:09,S0323,iPhone,Student/Guest,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00809,2026-05-10 13:33:11,S0322,Android,Operations,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00805,2026-05-10 13:33:21,S0321,iPhone,HR,Safari,joined_network,13,True,False,False,,False,False,21
+E00803,2026-05-10 13:33:23,S0320,Windows Laptop,HR,Firefox,submitted,13,True,False,True,[REDACTED],False,False,86
+E00810,2026-05-10 13:33:34,S0322,Android,Operations,Safari,joined_network,13,True,False,False,,False,False,21
+E00811,2026-05-10 13:33:43,S0322,Android,Operations,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00806,2026-05-10 13:33:51,S0321,iPhone,HR,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00807,2026-05-10 13:34:03,S0321,iPhone,HR,Safari,form_started,13,True,False,False,,False,False,53
+E00812,2026-05-10 13:34:11,S0322,Android,Operations,Safari,form_started,13,True,False,False,,False,False,53
+E00808,2026-05-10 13:34:23,S0321,iPhone,HR,Safari,submitted,13,True,False,True,[REDACTED],False,False,94
+E00814,2026-05-10 13:35:02,S0324,Android,Student/Guest,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00815,2026-05-10 13:35:27,S0324,Android,Student/Guest,Chrome,joined_network,13,True,False,False,,False,False,21
+E00816,2026-05-10 13:35:43,S0324,Android,Student/Guest,Chrome,portal_loaded,13,True,False,False,,False,False,31
+E00817,2026-05-10 13:37:03,S0325,Chromebook,Operations,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00818,2026-05-10 13:37:26,S0325,Chromebook,Operations,Chrome,joined_network,13,True,False,False,,False,False,21
+E00819,2026-05-10 13:38:07,S0326,Windows Laptop,Finance,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00820,2026-05-10 13:40:05,S0327,Windows Laptop,Student/Guest,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00821,2026-05-10 13:40:33,S0327,Windows Laptop,Student/Guest,Safari,joined_network,13,True,False,False,,False,False,21
+E00822,2026-05-10 13:40:48,S0327,Windows Laptop,Student/Guest,Safari,portal_loaded,13,True,False,False,,False,False,31
+E00823,2026-05-10 13:41:07,S0328,Android,Sales,Firefox,ssid_seen,13,True,False,False,,False,False,5
+E00824,2026-05-10 13:41:13,S0329,iPad,Operations,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00825,2026-05-10 13:41:20,S0329,iPad,Operations,Chrome,joined_network,13,True,False,False,,False,False,21
+E00826,2026-05-10 13:41:45,S0329,iPad,Operations,Chrome,portal_loaded,13,True,False,False,,False,False,31
+E00827,2026-05-10 13:42:09,S0330,iPhone,Operations,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00828,2026-05-10 13:42:11,S0331,Windows Laptop,Student/Guest,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00829,2026-05-10 13:42:34,S0331,Windows Laptop,Student/Guest,Chrome,joined_network,13,True,False,False,,False,False,21
+E00830,2026-05-10 13:42:53,S0331,Windows Laptop,Student/Guest,Chrome,portal_loaded,13,True,False,False,,False,False,31
+E00832,2026-05-10 13:43:07,S0333,iPhone,Sales,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00831,2026-05-10 13:43:10,S0332,iPhone,Student/Guest,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00833,2026-05-10 13:43:28,S0333,iPhone,Sales,Safari,joined_network,13,True,False,False,,False,False,21
+E00834,2026-05-10 13:45:12,S0334,Chromebook,Finance,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00835,2026-05-10 13:45:25,S0334,Chromebook,Finance,Chrome,joined_network,13,True,False,False,,False,False,21
+E00836,2026-05-10 13:46:08,S0335,Android,Operations,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00840,2026-05-10 13:48:00,S0337,Windows Laptop,HR,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00837,2026-05-10 13:48:11,S0336,Windows Laptop,Finance,Firefox,ssid_seen,13,True,False,False,,False,False,5
+E00841,2026-05-10 13:48:14,S0338,Windows Laptop,HR,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00838,2026-05-10 13:48:27,S0336,Windows Laptop,Finance,Firefox,joined_network,13,True,False,False,,False,False,21
+E00839,2026-05-10 13:48:47,S0336,Windows Laptop,Finance,Firefox,portal_loaded,13,True,False,False,,False,False,31
+E00850,2026-05-10 13:49:02,S0341,Windows Laptop,Operations,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00846,2026-05-10 13:49:04,S0340,iPad,Operations,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00842,2026-05-10 13:49:11,S0339,iPhone,IT,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00843,2026-05-10 13:49:21,S0339,iPhone,IT,Chrome,joined_network,13,True,False,False,,False,False,21
+E00847,2026-05-10 13:49:26,S0340,iPad,Operations,Chrome,joined_network,13,True,False,False,,False,False,21
+E00844,2026-05-10 13:49:43,S0339,iPhone,IT,Chrome,portal_loaded,13,True,False,False,,False,False,31
+E00848,2026-05-10 13:49:49,S0340,iPad,Operations,Chrome,portal_loaded,13,True,False,False,,False,False,31
+E00849,2026-05-10 13:50:03,S0340,iPad,Operations,Chrome,reported_suspicious,13,True,False,False,,False,True,0
+E00845,2026-05-10 13:50:12,S0339,iPhone,IT,Chrome,reported_suspicious,13,True,False,False,,False,True,0
+E00852,2026-05-10 13:52:05,S0343,Windows Laptop,HR,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00851,2026-05-10 13:52:12,S0342,Android,Student/Guest,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00853,2026-05-10 13:53:02,S0344,Android,IT,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00854,2026-05-10 13:53:26,S0344,Android,IT,Edge,joined_network,13,True,False,False,,False,False,21
+E00855,2026-05-10 13:53:41,S0344,Android,IT,Edge,portal_loaded,13,True,False,False,,False,False,31
+E00856,2026-05-10 13:54:08,S0345,iPad,IT,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00857,2026-05-10 13:56:07,S0346,iPad,Sales,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00862,2026-05-10 13:56:10,S0347,Android,Student/Guest,Chrome,ssid_seen,13,True,False,False,,False,False,5
+E00858,2026-05-10 13:56:23,S0346,iPad,Sales,Edge,joined_network,13,True,False,False,,False,False,21
+E00859,2026-05-10 13:56:41,S0346,iPad,Sales,Edge,portal_loaded,13,True,False,False,,False,False,31
+E00860,2026-05-10 13:57:10,S0346,iPad,Sales,Edge,form_started,13,True,False,False,,False,False,45
+E00861,2026-05-10 13:57:34,S0346,iPad,Sales,Edge,submitted,13,True,False,True,[REDACTED],False,False,86
+E00867,2026-05-10 13:59:00,S0350,Android,Operations,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00864,2026-05-10 13:59:06,S0349,MacBook,Student/Guest,Edge,ssid_seen,13,True,False,False,,False,False,5
+E00863,2026-05-10 13:59:14,S0348,MacBook,Finance,Safari,ssid_seen,13,True,False,False,,False,False,5
+E00865,2026-05-10 13:59:28,S0349,MacBook,Student/Guest,Edge,joined_network,13,True,False,False,,False,False,21
+E00866,2026-05-10 13:59:43,S0349,MacBook,Student/Guest,Edge,portal_loaded,13,True,False,False,,False,False,31
+E00868,2026-05-10 14:03:14,S0351,Chromebook,Sales,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00869,2026-05-10 14:04:04,S0352,iPhone,HR,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00870,2026-05-10 14:04:09,S0353,iPhone,Sales,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00871,2026-05-10 14:04:30,S0353,iPhone,Sales,Chrome,joined_network,14,False,False,False,,False,False,15
+E00872,2026-05-10 14:04:44,S0353,iPhone,Sales,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00876,2026-05-10 14:06:00,S0355,Windows Laptop,Sales,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00873,2026-05-10 14:06:05,S0354,Chromebook,Sales,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00874,2026-05-10 14:06:23,S0354,Chromebook,Sales,Chrome,joined_network,14,False,False,False,,False,False,15
+E00875,2026-05-10 14:06:44,S0354,Chromebook,Sales,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00878,2026-05-10 14:08:01,S0357,iPhone,Student/Guest,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00877,2026-05-10 14:08:09,S0356,iPhone,IT,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00879,2026-05-10 14:08:33,S0357,iPhone,Student/Guest,Safari,joined_network,14,False,False,False,,False,False,15
+E00880,2026-05-10 14:08:52,S0357,iPhone,Student/Guest,Safari,portal_loaded,14,False,False,False,,False,False,25
+E00881,2026-05-10 14:09:11,S0358,Windows Laptop,Finance,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00882,2026-05-10 14:10:02,S0359,Android,Operations,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00883,2026-05-10 14:10:28,S0359,Android,Operations,Chrome,joined_network,14,False,False,False,,False,False,15
+E00884,2026-05-10 14:10:41,S0359,Android,Operations,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00886,2026-05-10 14:11:02,S0360,MacBook,Sales,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00885,2026-05-10 14:11:06,S0359,Android,Operations,Chrome,form_started,14,False,False,False,,False,False,53
+E00887,2026-05-10 14:11:28,S0360,MacBook,Sales,Safari,joined_network,14,False,False,False,,False,False,15
+E00888,2026-05-10 14:11:54,S0360,MacBook,Sales,Safari,portal_loaded,14,False,False,False,,False,False,25
+E00889,2026-05-10 14:13:14,S0361,MacBook,IT,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00890,2026-05-10 14:14:01,S0362,Windows Laptop,Sales,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00896,2026-05-10 14:16:02,S0365,Android,HR,Firefox,ssid_seen,14,False,False,False,,False,False,5
+E00895,2026-05-10 14:16:09,S0364,iPad,Sales,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00891,2026-05-10 14:16:11,S0363,Android,Sales,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00892,2026-05-10 14:16:26,S0363,Android,Sales,Chrome,joined_network,14,False,False,False,,False,False,15
+E00893,2026-05-10 14:16:51,S0363,Android,Sales,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00894,2026-05-10 14:17:06,S0363,Android,Sales,Chrome,form_started,14,False,False,False,,False,False,53
+E00897,2026-05-10 14:18:12,S0366,iPhone,Sales,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00898,2026-05-10 14:20:04,S0367,Android,Operations,Firefox,ssid_seen,14,False,False,False,,False,False,5
+E00903,2026-05-10 14:20:04,S0368,Android,Operations,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00899,2026-05-10 14:20:22,S0367,Android,Operations,Firefox,joined_network,14,False,False,False,,False,False,15
+E00904,2026-05-10 14:20:26,S0368,Android,Operations,Edge,joined_network,14,False,False,False,,False,False,15
+E00900,2026-05-10 14:20:40,S0367,Android,Operations,Firefox,portal_loaded,14,False,False,False,,False,False,25
+E00905,2026-05-10 14:20:47,S0368,Android,Operations,Edge,portal_loaded,14,False,False,False,,False,False,25
+E00901,2026-05-10 14:21:03,S0367,Android,Operations,Firefox,form_started,14,False,False,False,,False,False,53
+E00906,2026-05-10 14:21:04,S0369,MacBook,HR,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00902,2026-05-10 14:21:25,S0367,Android,Operations,Firefox,submitted,14,False,False,True,[REDACTED],False,False,88
+E00907,2026-05-10 14:21:34,S0369,MacBook,HR,Edge,joined_network,14,False,False,False,,False,False,15
+E00908,2026-05-10 14:21:50,S0369,MacBook,HR,Edge,portal_loaded,14,False,False,False,,False,False,25
+E00909,2026-05-10 14:22:01,S0370,Android,Sales,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00910,2026-05-10 14:22:25,S0370,Android,Sales,Chrome,joined_network,14,False,False,False,,False,False,15
+E00911,2026-05-10 14:22:51,S0370,Android,Sales,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00912,2026-05-10 14:23:01,S0370,Android,Sales,Chrome,form_started,14,False,False,False,,False,False,53
+E00913,2026-05-10 14:23:06,S0371,Android,Student/Guest,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00914,2026-05-10 14:23:21,S0371,Android,Student/Guest,Chrome,joined_network,14,False,False,False,,False,False,15
+E00915,2026-05-10 14:23:51,S0371,Android,Student/Guest,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00916,2026-05-10 14:26:04,S0372,Windows Laptop,Student/Guest,Firefox,ssid_seen,14,False,False,False,,False,False,5
+E00917,2026-05-10 14:26:07,S0373,Chromebook,HR,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00918,2026-05-10 14:27:07,S0374,iPhone,Sales,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00919,2026-05-10 14:27:32,S0374,iPhone,Sales,Chrome,joined_network,14,False,False,False,,False,False,15
+E00920,2026-05-10 14:27:41,S0374,iPhone,Sales,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00921,2026-05-10 14:28:13,S0374,iPhone,Sales,Chrome,form_started,14,False,False,False,,False,False,53
+E00922,2026-05-10 14:30:08,S0375,MacBook,Finance,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00923,2026-05-10 14:30:21,S0375,MacBook,Finance,Edge,joined_network,14,False,False,False,,False,False,15
+E00924,2026-05-10 14:30:48,S0375,MacBook,Finance,Edge,portal_loaded,14,False,False,False,,False,False,25
+E00925,2026-05-10 14:31:02,S0376,iPhone,Finance,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00929,2026-05-10 14:31:06,S0377,Chromebook,Finance,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00926,2026-05-10 14:31:33,S0376,iPhone,Finance,Chrome,joined_network,14,False,False,False,,False,False,15
+E00927,2026-05-10 14:31:45,S0376,iPhone,Finance,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00930,2026-05-10 14:32:02,S0378,Android,Sales,Firefox,ssid_seen,14,False,False,False,,False,False,5
+E00928,2026-05-10 14:32:07,S0376,iPhone,Finance,Chrome,form_started,14,False,False,False,,False,False,53
+E00931,2026-05-10 14:32:22,S0378,Android,Sales,Firefox,joined_network,14,False,False,False,,False,False,15
+E00932,2026-05-10 14:32:47,S0378,Android,Sales,Firefox,portal_loaded,14,False,False,False,,False,False,25
+E00933,2026-05-10 14:33:10,S0379,iPad,Student/Guest,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00934,2026-05-10 14:34:05,S0380,iPhone,Student/Guest,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00935,2026-05-10 14:34:32,S0380,iPhone,Student/Guest,Chrome,joined_network,14,False,False,False,,False,False,15
+E00936,2026-05-10 14:34:46,S0380,iPhone,Student/Guest,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00937,2026-05-10 14:38:02,S0381,Android,Student/Guest,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00938,2026-05-10 14:38:04,S0382,Android,Operations,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00939,2026-05-10 14:38:24,S0382,Android,Operations,Safari,joined_network,14,False,False,False,,False,False,15
+E00940,2026-05-10 14:38:44,S0382,Android,Operations,Safari,portal_loaded,14,False,False,False,,False,False,25
+E00941,2026-05-10 14:39:10,S0382,Android,Operations,Safari,form_started,14,False,False,False,,False,False,53
+E00942,2026-05-10 14:40:01,S0383,Android,IT,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00951,2026-05-10 14:40:03,S0386,iPad,Operations,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00948,2026-05-10 14:40:13,S0385,iPad,Student/Guest,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00944,2026-05-10 14:40:13,S0384,Android,Sales,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00943,2026-05-10 14:40:27,S0383,Android,IT,Chrome,joined_network,14,False,False,False,,False,False,15
+E00945,2026-05-10 14:40:29,S0384,Android,Sales,Chrome,joined_network,14,False,False,False,,False,False,15
+E00949,2026-05-10 14:40:32,S0385,iPad,Student/Guest,Edge,joined_network,14,False,False,False,,False,False,15
+E00946,2026-05-10 14:40:42,S0384,Android,Sales,Chrome,portal_loaded,14,False,False,False,,False,False,25
+E00950,2026-05-10 14:40:43,S0385,iPad,Student/Guest,Edge,portal_loaded,14,False,False,False,,False,False,25
+E00947,2026-05-10 14:41:05,S0384,Android,Sales,Chrome,reported_suspicious,14,False,False,False,,False,True,0
+E00952,2026-05-10 14:41:08,S0387,Android,Student/Guest,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00953,2026-05-10 14:42:07,S0388,Windows Laptop,Operations,Firefox,ssid_seen,14,False,False,False,,False,False,5
+E00954,2026-05-10 14:42:07,S0389,Windows Laptop,Operations,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00955,2026-05-10 14:44:11,S0390,iPad,Student/Guest,Firefox,ssid_seen,14,False,False,False,,False,False,5
+E00956,2026-05-10 14:45:07,S0391,iPhone,IT,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00957,2026-05-10 14:45:10,S0392,MacBook,IT,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00958,2026-05-10 14:45:26,S0392,MacBook,IT,Safari,joined_network,14,False,False,False,,False,False,15
+E00959,2026-05-10 14:45:41,S0392,MacBook,IT,Safari,portal_loaded,14,False,False,False,,False,False,25
+E00961,2026-05-10 14:46:03,S0394,Android,IT,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00964,2026-05-10 14:46:06,S0396,iPad,Operations,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00963,2026-05-10 14:46:11,S0395,Android,Sales,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00960,2026-05-10 14:46:12,S0393,Android,Finance,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00962,2026-05-10 14:46:22,S0394,Android,IT,Chrome,joined_network,14,False,False,False,,False,False,15
+E00965,2026-05-10 14:50:05,S0397,iPhone,IT,Chrome,ssid_seen,14,False,False,False,,False,False,5
+E00966,2026-05-10 14:51:00,S0398,iPhone,Sales,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00969,2026-05-10 14:51:06,S0399,MacBook,Operations,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00970,2026-05-10 14:51:26,S0399,MacBook,Operations,Edge,joined_network,14,False,False,False,,False,False,15
+E00967,2026-05-10 14:51:31,S0398,iPhone,Sales,Safari,joined_network,14,False,False,False,,False,False,15
+E00971,2026-05-10 14:51:40,S0399,MacBook,Operations,Edge,portal_loaded,14,False,False,False,,False,False,25
+E00968,2026-05-10 14:51:45,S0398,iPhone,Sales,Safari,portal_loaded,14,False,False,False,,False,False,25
+E00974,2026-05-10 14:53:00,S0401,Windows Laptop,Sales,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00972,2026-05-10 14:53:12,S0400,iPhone,Operations,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00973,2026-05-10 14:53:33,S0400,iPhone,Operations,Safari,joined_network,14,False,False,False,,False,False,15
+E00975,2026-05-10 14:55:08,S0402,iPhone,Operations,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00976,2026-05-10 14:55:27,S0402,iPhone,Operations,Safari,joined_network,14,False,False,False,,False,False,15
+E00977,2026-05-10 14:56:04,S0403,Chromebook,Sales,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00978,2026-05-10 14:57:01,S0404,iPhone,IT,Safari,ssid_seen,14,False,False,False,,False,False,5
+E00979,2026-05-10 14:57:31,S0404,iPhone,IT,Safari,joined_network,14,False,False,False,,False,False,15
+E00980,2026-05-10 14:57:53,S0404,iPhone,IT,Safari,portal_loaded,14,False,False,False,,False,False,25
+E00981,2026-05-10 14:58:10,S0404,iPhone,IT,Safari,reported_suspicious,14,False,False,False,,False,True,0
+E00982,2026-05-10 14:59:06,S0405,iPhone,Sales,Edge,ssid_seen,14,False,False,False,,False,False,5
+E00983,2026-05-10 14:59:32,S0405,iPhone,Sales,Edge,joined_network,14,False,False,False,,False,False,15
+E00984,2026-05-10 14:59:50,S0405,iPhone,Sales,Edge,portal_loaded,14,False,False,False,,False,False,25
+E00985,2026-05-10 15:00:08,S0405,iPhone,Sales,Edge,form_started,15,False,False,False,,False,False,53
+E00986,2026-05-10 15:01:07,S0406,Android,Student/Guest,Safari,ssid_seen,15,False,True,False,,False,False,5
+E00987,2026-05-10 15:01:28,S0406,Android,Student/Guest,Safari,joined_network,15,False,True,False,,False,False,15
+E00988,2026-05-10 15:01:44,S0406,Android,Student/Guest,Safari,portal_loaded,15,False,True,False,,False,False,25
+E00989,2026-05-10 15:02:11,S0406,Android,Student/Guest,Safari,reported_suspicious,15,False,True,False,,False,True,0
+E00990,2026-05-10 15:04:10,S0407,MacBook,IT,Edge,ssid_seen,15,False,True,False,,False,False,5
+E00991,2026-05-10 15:04:26,S0407,MacBook,IT,Edge,joined_network,15,False,True,False,,False,False,15
+E00992,2026-05-10 15:05:06,S0408,MacBook,Sales,Safari,ssid_seen,15,False,True,False,,False,False,5
+E00993,2026-05-10 15:05:31,S0408,MacBook,Sales,Safari,joined_network,15,False,True,False,,False,False,15
+E00994,2026-05-10 15:05:42,S0408,MacBook,Sales,Safari,portal_loaded,15,False,True,False,,False,False,25
+E00995,2026-05-10 15:07:05,S0409,MacBook,Operations,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E00998,2026-05-10 15:07:05,S0410,iPhone,Operations,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01000,2026-05-10 15:07:10,S0411,MacBook,Operations,Safari,ssid_seen,15,False,True,False,,False,False,5
+E00996,2026-05-10 15:07:21,S0409,MacBook,Operations,Chrome,joined_network,15,False,True,False,,False,False,15
+E00999,2026-05-10 15:07:32,S0410,iPhone,Operations,Chrome,joined_network,15,False,True,False,,False,False,15
+E00997,2026-05-10 15:07:40,S0409,MacBook,Operations,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01008,2026-05-10 15:08:05,S0414,MacBook,Operations,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01001,2026-05-10 15:08:06,S0412,Chromebook,Operations,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01004,2026-05-10 15:08:07,S0413,Windows Laptop,Sales,Firefox,ssid_seen,15,False,True,False,,False,False,5
+E01002,2026-05-10 15:08:29,S0412,Chromebook,Operations,Safari,joined_network,15,False,True,False,,False,False,15
+E01005,2026-05-10 15:08:32,S0413,Windows Laptop,Sales,Firefox,joined_network,15,False,True,False,,False,False,15
+E01006,2026-05-10 15:08:44,S0413,Windows Laptop,Sales,Firefox,portal_loaded,15,False,True,False,,False,False,25
+E01003,2026-05-10 15:08:52,S0412,Chromebook,Operations,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01007,2026-05-10 15:09:11,S0413,Windows Laptop,Sales,Firefox,form_started,15,False,True,False,,False,False,45
+E01009,2026-05-10 15:09:13,S0415,Android,Sales,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01010,2026-05-10 15:12:13,S0416,Android,IT,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01011,2026-05-10 15:12:33,S0416,Android,IT,Safari,joined_network,15,False,True,False,,False,False,15
+E01012,2026-05-10 15:12:45,S0416,Android,IT,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01013,2026-05-10 15:13:02,S0416,Android,IT,Safari,form_started,15,False,True,False,,False,False,53
+E01015,2026-05-10 15:13:02,S0417,MacBook,Sales,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01016,2026-05-10 15:13:31,S0417,MacBook,Sales,Safari,joined_network,15,False,True,False,,False,False,15
+E01014,2026-05-10 15:13:32,S0416,Android,IT,Safari,reported_suspicious,15,False,True,False,,False,True,0
+E01017,2026-05-10 15:13:44,S0417,MacBook,Sales,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01025,2026-05-10 15:14:02,S0420,Android,Sales,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01020,2026-05-10 15:14:02,S0418,Android,HR,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01018,2026-05-10 15:14:03,S0417,MacBook,Sales,Safari,form_started,15,False,True,False,,False,False,45
+E01021,2026-05-10 15:14:04,S0419,iPhone,Sales,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01019,2026-05-10 15:14:28,S0417,MacBook,Sales,Safari,submitted,15,False,True,True,[REDACTED],False,False,80
+E01022,2026-05-10 15:14:30,S0419,iPhone,Sales,Chrome,joined_network,15,False,True,False,,False,False,15
+E01026,2026-05-10 15:14:33,S0420,Android,Sales,Safari,joined_network,15,False,True,False,,False,False,15
+E01027,2026-05-10 15:14:48,S0420,Android,Sales,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01023,2026-05-10 15:14:51,S0419,iPhone,Sales,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01024,2026-05-10 15:15:07,S0419,iPhone,Sales,Chrome,form_started,15,False,True,False,,False,False,53
+E01032,2026-05-10 15:16:02,S0422,Chromebook,HR,Edge,ssid_seen,15,False,True,False,,False,False,5
+E01028,2026-05-10 15:16:08,S0421,iPhone,Operations,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01033,2026-05-10 15:16:25,S0422,Chromebook,HR,Edge,joined_network,15,False,True,False,,False,False,15
+E01029,2026-05-10 15:16:26,S0421,iPhone,Operations,Chrome,joined_network,15,False,True,False,,False,False,15
+E01030,2026-05-10 15:16:40,S0421,iPhone,Operations,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01034,2026-05-10 15:16:41,S0422,Chromebook,HR,Edge,portal_loaded,15,False,True,False,,False,False,25
+E01035,2026-05-10 15:17:02,S0423,Windows Laptop,Sales,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01031,2026-05-10 15:17:05,S0421,iPhone,Operations,Chrome,form_started,15,False,True,False,,False,False,53
+E01039,2026-05-10 15:18:01,S0425,iPhone,IT,Edge,ssid_seen,15,False,True,False,,False,False,5
+E01036,2026-05-10 15:18:07,S0424,iPhone,Finance,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01037,2026-05-10 15:18:23,S0424,iPhone,Finance,Safari,joined_network,15,False,True,False,,False,False,15
+E01040,2026-05-10 15:18:23,S0425,iPhone,IT,Edge,joined_network,15,False,True,False,,False,False,15
+E01041,2026-05-10 15:18:42,S0425,iPhone,IT,Edge,portal_loaded,15,False,True,False,,False,False,25
+E01038,2026-05-10 15:18:49,S0424,iPhone,Finance,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01042,2026-05-10 15:19:13,S0426,Windows Laptop,Finance,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01043,2026-05-10 15:19:26,S0426,Windows Laptop,Finance,Chrome,joined_network,15,False,True,False,,False,False,15
+E01044,2026-05-10 15:19:40,S0426,Windows Laptop,Finance,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01045,2026-05-10 15:20:14,S0427,Windows Laptop,Finance,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01046,2026-05-10 15:20:20,S0427,Windows Laptop,Finance,Chrome,joined_network,15,False,True,False,,False,False,15
+E01047,2026-05-10 15:20:41,S0427,Windows Laptop,Finance,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01048,2026-05-10 15:21:10,S0428,iPad,IT,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01049,2026-05-10 15:21:20,S0428,iPad,IT,Chrome,joined_network,15,False,True,False,,False,False,15
+E01050,2026-05-10 15:21:51,S0428,iPad,IT,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01051,2026-05-10 15:22:10,S0428,iPad,IT,Chrome,form_started,15,False,True,False,,False,False,45
+E01052,2026-05-10 15:22:34,S0428,iPad,IT,Chrome,submitted,15,False,True,True,[REDACTED],False,False,80
+E01054,2026-05-10 15:23:04,S0430,iPad,Student/Guest,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01053,2026-05-10 15:23:06,S0429,MacBook,Student/Guest,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01057,2026-05-10 15:23:13,S0431,Windows Laptop,Student/Guest,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01055,2026-05-10 15:23:32,S0430,iPad,Student/Guest,Chrome,joined_network,15,False,True,False,,False,False,15
+E01056,2026-05-10 15:23:44,S0430,iPad,Student/Guest,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01063,2026-05-10 15:24:01,S0433,MacBook,Sales,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01058,2026-05-10 15:24:03,S0432,MacBook,HR,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01067,2026-05-10 15:24:05,S0434,MacBook,Student/Guest,Edge,ssid_seen,15,False,True,False,,False,False,5
+E01059,2026-05-10 15:24:26,S0432,MacBook,HR,Safari,joined_network,15,False,True,False,,False,False,15
+E01068,2026-05-10 15:24:26,S0434,MacBook,Student/Guest,Edge,joined_network,15,False,True,False,,False,False,15
+E01064,2026-05-10 15:24:30,S0433,MacBook,Sales,Safari,joined_network,15,False,True,False,,False,False,15
+E01069,2026-05-10 15:24:49,S0434,MacBook,Student/Guest,Edge,portal_loaded,15,False,True,False,,False,False,25
+E01060,2026-05-10 15:24:51,S0432,MacBook,HR,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01065,2026-05-10 15:24:54,S0433,MacBook,Sales,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01061,2026-05-10 15:25:05,S0432,MacBook,HR,Safari,form_started,15,False,True,False,,False,False,45
+E01070,2026-05-10 15:25:06,S0434,MacBook,Student/Guest,Edge,form_started,15,False,True,False,,False,False,45
+E01066,2026-05-10 15:25:11,S0433,MacBook,Sales,Safari,reported_suspicious,15,False,True,False,,False,True,0
+E01071,2026-05-10 15:25:30,S0434,MacBook,Student/Guest,Edge,submitted,15,False,True,True,[REDACTED],False,False,80
+E01062,2026-05-10 15:25:32,S0432,MacBook,HR,Safari,reported_suspicious,15,False,True,False,,False,True,0
+E01072,2026-05-10 15:28:03,S0435,Android,Student/Guest,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01075,2026-05-10 15:28:06,S0437,iPhone,Operations,Edge,ssid_seen,15,False,True,False,,False,False,5
+E01074,2026-05-10 15:28:13,S0436,Android,Finance,Edge,ssid_seen,15,False,True,False,,False,False,5
+E01073,2026-05-10 15:28:27,S0435,Android,Student/Guest,Safari,joined_network,15,False,True,False,,False,False,15
+E01076,2026-05-10 15:28:34,S0437,iPhone,Operations,Edge,joined_network,15,False,True,False,,False,False,15
+E01077,2026-05-10 15:30:01,S0438,MacBook,HR,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01078,2026-05-10 15:33:02,S0439,Chromebook,Finance,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01079,2026-05-10 15:36:07,S0440,iPhone,Sales,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01081,2026-05-10 15:36:08,S0441,Android,Finance,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01080,2026-05-10 15:36:25,S0440,iPhone,Sales,Chrome,joined_network,15,False,True,False,,False,False,15
+E01082,2026-05-10 15:38:00,S0442,MacBook,Student/Guest,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01083,2026-05-10 15:38:02,S0443,MacBook,Student/Guest,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01084,2026-05-10 15:38:31,S0443,MacBook,Student/Guest,Safari,joined_network,15,False,True,False,,False,False,15
+E01085,2026-05-10 15:40:00,S0444,iPhone,HR,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01089,2026-05-10 15:41:07,S0446,Android,Sales,Edge,ssid_seen,15,False,True,False,,False,False,5
+E01086,2026-05-10 15:41:13,S0445,MacBook,Student/Guest,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01090,2026-05-10 15:41:24,S0446,Android,Sales,Edge,joined_network,15,False,True,False,,False,False,15
+E01087,2026-05-10 15:41:25,S0445,MacBook,Student/Guest,Chrome,joined_network,15,False,True,False,,False,False,15
+E01091,2026-05-10 15:41:52,S0446,Android,Sales,Edge,portal_loaded,15,False,True,False,,False,False,25
+E01088,2026-05-10 15:41:53,S0445,MacBook,Student/Guest,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01092,2026-05-10 15:42:12,S0447,Chromebook,HR,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01093,2026-05-10 15:42:33,S0447,Chromebook,HR,Chrome,joined_network,15,False,True,False,,False,False,15
+E01094,2026-05-10 15:42:43,S0447,Chromebook,HR,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01095,2026-05-10 15:43:04,S0447,Chromebook,HR,Chrome,reported_suspicious,15,False,True,False,,False,True,0
+E01096,2026-05-10 15:44:07,S0448,Android,Sales,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01097,2026-05-10 15:45:06,S0449,MacBook,Sales,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01098,2026-05-10 15:45:21,S0449,MacBook,Sales,Safari,joined_network,15,False,True,False,,False,False,15
+E01099,2026-05-10 15:45:43,S0449,MacBook,Sales,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01100,2026-05-10 15:48:05,S0450,iPhone,IT,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01101,2026-05-10 15:48:30,S0450,iPhone,IT,Chrome,joined_network,15,False,True,False,,False,False,15
+E01102,2026-05-10 15:48:43,S0450,iPhone,IT,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01103,2026-05-10 15:49:04,S0450,iPhone,IT,Chrome,form_started,15,False,True,False,,False,False,53
+E01105,2026-05-10 15:49:12,S0451,Android,HR,Firefox,ssid_seen,15,False,True,False,,False,False,5
+E01104,2026-05-10 15:49:26,S0450,iPhone,IT,Chrome,reported_suspicious,15,False,True,False,,False,True,0
+E01106,2026-05-10 15:49:33,S0451,Android,HR,Firefox,joined_network,15,False,True,False,,False,False,15
+E01107,2026-05-10 15:50:01,S0452,Android,IT,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01108,2026-05-10 15:50:32,S0452,Android,IT,Chrome,joined_network,15,False,True,False,,False,False,15
+E01109,2026-05-10 15:54:05,S0453,MacBook,Student/Guest,Firefox,ssid_seen,15,False,True,False,,False,False,5
+E01110,2026-05-10 15:54:33,S0453,MacBook,Student/Guest,Firefox,joined_network,15,False,True,False,,False,False,15
+E01111,2026-05-10 15:55:06,S0454,iPhone,Finance,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01112,2026-05-10 15:55:07,S0455,Windows Laptop,Finance,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01113,2026-05-10 15:55:21,S0455,Windows Laptop,Finance,Chrome,joined_network,15,False,True,False,,False,False,15
+E01114,2026-05-10 15:55:41,S0455,Windows Laptop,Finance,Chrome,portal_loaded,15,False,True,False,,False,False,25
+E01115,2026-05-10 15:56:03,S0455,Windows Laptop,Finance,Chrome,form_started,15,False,True,False,,False,False,45
+E01118,2026-05-10 15:56:05,S0457,MacBook,Operations,Edge,ssid_seen,15,False,True,False,,False,False,5
+E01120,2026-05-10 15:56:07,S0459,Android,Operations,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01119,2026-05-10 15:56:10,S0458,Windows Laptop,Student/Guest,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01117,2026-05-10 15:56:11,S0456,Android,Finance,Chrome,ssid_seen,15,False,True,False,,False,False,5
+E01116,2026-05-10 15:56:29,S0455,Windows Laptop,Finance,Chrome,reported_suspicious,15,False,True,False,,False,True,0
+E01121,2026-05-10 15:57:08,S0460,Chromebook,Operations,Safari,ssid_seen,15,False,True,False,,False,False,5
+E01122,2026-05-10 15:57:32,S0460,Chromebook,Operations,Safari,joined_network,15,False,True,False,,False,False,15
+E01123,2026-05-10 15:57:51,S0460,Chromebook,Operations,Safari,portal_loaded,15,False,True,False,,False,False,25
+E01124,2026-05-10 15:59:04,S0461,Chromebook,Finance,Firefox,ssid_seen,15,False,True,False,,False,False,5
+E01125,2026-05-10 16:00:08,S0462,iPhone,Operations,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01126,2026-05-10 16:00:20,S0462,iPhone,Operations,Safari,joined_network,16,False,True,False,,False,False,15
+E01127,2026-05-10 16:00:52,S0462,iPhone,Operations,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01132,2026-05-10 16:01:05,S0465,Android,Student/Guest,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01128,2026-05-10 16:01:05,S0462,iPhone,Operations,Safari,form_started,16,False,True,False,,False,False,53
+E01131,2026-05-10 16:01:09,S0464,Windows Laptop,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01130,2026-05-10 16:01:12,S0463,iPhone,HR,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01129,2026-05-10 16:01:20,S0462,iPhone,Operations,Safari,submitted,16,False,True,True,[REDACTED],False,False,88
+E01133,2026-05-10 16:01:34,S0465,Android,Student/Guest,Chrome,joined_network,16,False,True,False,,False,False,15
+E01134,2026-05-10 16:03:08,S0466,Chromebook,Operations,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01135,2026-05-10 16:03:27,S0466,Chromebook,Operations,Chrome,joined_network,16,False,True,False,,False,False,15
+E01136,2026-05-10 16:03:42,S0466,Chromebook,Operations,Chrome,portal_loaded,16,False,True,False,,False,False,25
+E01137,2026-05-10 16:04:00,S0466,Chromebook,Operations,Chrome,form_started,16,False,True,False,,False,False,45
+E01138,2026-05-10 16:04:21,S0466,Chromebook,Operations,Chrome,submitted,16,False,True,True,[REDACTED],False,False,80
+E01139,2026-05-10 16:05:14,S0467,Windows Laptop,Sales,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01140,2026-05-10 16:05:30,S0467,Windows Laptop,Sales,Safari,joined_network,16,False,True,False,,False,False,15
+E01141,2026-05-10 16:05:44,S0467,Windows Laptop,Sales,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01144,2026-05-10 16:06:12,S0468,Android,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01142,2026-05-10 16:06:14,S0467,Windows Laptop,Sales,Safari,form_started,16,False,True,False,,False,False,45
+E01145,2026-05-10 16:06:21,S0468,Android,HR,Safari,joined_network,16,False,True,False,,False,False,15
+E01143,2026-05-10 16:06:31,S0467,Windows Laptop,Sales,Safari,submitted,16,False,True,True,[REDACTED],False,False,80
+E01146,2026-05-10 16:06:49,S0468,Android,HR,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01147,2026-05-10 16:07:02,S0468,Android,HR,Safari,form_started,16,False,True,False,,False,False,53
+E01148,2026-05-10 16:07:08,S0469,Windows Laptop,Sales,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01149,2026-05-10 16:08:10,S0470,Windows Laptop,Student/Guest,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01150,2026-05-10 16:10:00,S0471,Windows Laptop,Student/Guest,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01153,2026-05-10 16:10:00,S0472,iPhone,Sales,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01158,2026-05-10 16:10:09,S0473,iPhone,Operations,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01151,2026-05-10 16:10:26,S0471,Windows Laptop,Student/Guest,Chrome,joined_network,16,False,True,False,,False,False,15
+E01154,2026-05-10 16:10:33,S0472,iPhone,Sales,Safari,joined_network,16,False,True,False,,False,False,15
+E01152,2026-05-10 16:10:46,S0471,Windows Laptop,Student/Guest,Chrome,portal_loaded,16,False,True,False,,False,False,25
+E01155,2026-05-10 16:10:50,S0472,iPhone,Sales,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01156,2026-05-10 16:11:05,S0472,iPhone,Sales,Safari,form_started,16,False,True,False,,False,False,53
+E01159,2026-05-10 16:11:05,S0474,Android,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01160,2026-05-10 16:11:27,S0474,Android,HR,Safari,joined_network,16,False,True,False,,False,False,15
+E01157,2026-05-10 16:11:27,S0472,iPhone,Sales,Safari,submitted,16,False,True,True,[REDACTED],False,False,88
+E01161,2026-05-10 16:11:43,S0474,Android,HR,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01162,2026-05-10 16:12:13,S0474,Android,HR,Safari,form_started,16,False,True,False,,False,False,53
+E01164,2026-05-10 16:14:03,S0476,Windows Laptop,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01163,2026-05-10 16:14:06,S0475,iPad,Operations,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01171,2026-05-10 16:14:06,S0478,Chromebook,Operations,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01167,2026-05-10 16:14:07,S0477,iPhone,Operations,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01168,2026-05-10 16:14:20,S0477,iPhone,Operations,Chrome,joined_network,16,False,True,False,,False,False,15
+E01172,2026-05-10 16:14:23,S0478,Chromebook,Operations,Edge,joined_network,16,False,True,False,,False,False,15
+E01165,2026-05-10 16:14:27,S0476,Windows Laptop,HR,Safari,joined_network,16,False,True,False,,False,False,15
+E01166,2026-05-10 16:14:43,S0476,Windows Laptop,HR,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01169,2026-05-10 16:14:46,S0477,iPhone,Operations,Chrome,portal_loaded,16,False,True,False,,False,False,25
+E01173,2026-05-10 16:14:49,S0478,Chromebook,Operations,Edge,portal_loaded,16,False,True,False,,False,False,25
+E01170,2026-05-10 16:15:00,S0477,iPhone,Operations,Chrome,form_started,16,False,True,False,,False,False,53
+E01178,2026-05-10 16:15:02,S0480,iPhone,Student/Guest,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01174,2026-05-10 16:15:08,S0479,iPhone,Finance,Firefox,ssid_seen,16,False,True,False,,False,False,5
+E01183,2026-05-10 16:15:10,S0481,iPhone,Finance,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01184,2026-05-10 16:15:28,S0481,iPhone,Finance,Chrome,joined_network,16,False,True,False,,False,False,15
+E01179,2026-05-10 16:15:32,S0480,iPhone,Student/Guest,Edge,joined_network,16,False,True,False,,False,False,15
+E01175,2026-05-10 16:15:33,S0479,iPhone,Finance,Firefox,joined_network,16,False,True,False,,False,False,15
+E01180,2026-05-10 16:15:45,S0480,iPhone,Student/Guest,Edge,portal_loaded,16,False,True,False,,False,False,25
+E01176,2026-05-10 16:15:51,S0479,iPhone,Finance,Firefox,portal_loaded,16,False,True,False,,False,False,25
+E01185,2026-05-10 16:16:05,S0482,Chromebook,HR,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01177,2026-05-10 16:16:08,S0479,iPhone,Finance,Firefox,form_started,16,False,True,False,,False,False,53
+E01181,2026-05-10 16:16:12,S0480,iPhone,Student/Guest,Edge,form_started,16,False,True,False,,False,False,53
+E01182,2026-05-10 16:16:20,S0480,iPhone,Student/Guest,Edge,submitted,16,False,True,True,[REDACTED],False,False,88
+E01186,2026-05-10 16:16:27,S0482,Chromebook,HR,Edge,joined_network,16,False,True,False,,False,False,15
+E01189,2026-05-10 16:17:10,S0485,iPad,Finance,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01187,2026-05-10 16:17:10,S0483,Windows Laptop,Student/Guest,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01188,2026-05-10 16:17:11,S0484,Android,Finance,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01190,2026-05-10 16:17:33,S0485,iPad,Finance,Chrome,joined_network,16,False,True,False,,False,False,15
+E01191,2026-05-10 16:17:42,S0485,iPad,Finance,Chrome,portal_loaded,16,False,True,False,,False,False,25
+E01192,2026-05-10 16:18:12,S0485,iPad,Finance,Chrome,form_started,16,False,True,False,,False,False,45
+E01193,2026-05-10 16:18:26,S0485,iPad,Finance,Chrome,submitted,16,False,True,True,[REDACTED],False,False,80
+E01194,2026-05-10 16:19:04,S0486,Chromebook,IT,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01195,2026-05-10 16:21:06,S0487,Android,Sales,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01196,2026-05-10 16:21:26,S0487,Android,Sales,Safari,joined_network,16,False,True,False,,False,False,15
+E01197,2026-05-10 16:21:43,S0487,Android,Sales,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01198,2026-05-10 16:22:12,S0488,Windows Laptop,Finance,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01199,2026-05-10 16:25:04,S0489,Android,Sales,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01200,2026-05-10 16:25:08,S0490,Windows Laptop,Finance,Firefox,ssid_seen,16,False,True,False,,False,False,5
+E01201,2026-05-10 16:26:08,S0491,iPhone,IT,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01202,2026-05-10 16:26:20,S0491,iPhone,IT,Edge,joined_network,16,False,True,False,,False,False,15
+E01206,2026-05-10 16:32:03,S0493,MacBook,IT,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01209,2026-05-10 16:32:06,S0494,iPhone,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01203,2026-05-10 16:32:09,S0492,iPhone,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01207,2026-05-10 16:32:27,S0493,MacBook,IT,Safari,joined_network,16,False,True,False,,False,False,15
+E01204,2026-05-10 16:32:29,S0492,iPhone,HR,Safari,joined_network,16,False,True,False,,False,False,15
+E01205,2026-05-10 16:32:41,S0492,iPhone,HR,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01208,2026-05-10 16:32:42,S0493,MacBook,IT,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01210,2026-05-10 16:34:05,S0495,Android,Operations,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01211,2026-05-10 16:34:25,S0495,Android,Operations,Chrome,joined_network,16,False,True,False,,False,False,15
+E01212,2026-05-10 16:34:46,S0495,Android,Operations,Chrome,portal_loaded,16,False,True,False,,False,False,25
+E01213,2026-05-10 16:35:00,S0496,Windows Laptop,Sales,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01214,2026-05-10 16:36:04,S0497,iPad,HR,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01216,2026-05-10 16:36:06,S0498,iPhone,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01223,2026-05-10 16:36:09,S0500,iPhone,Finance,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01218,2026-05-10 16:36:10,S0499,iPhone,Operations,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01219,2026-05-10 16:36:21,S0499,iPhone,Operations,Chrome,joined_network,16,False,True,False,,False,False,15
+E01217,2026-05-10 16:36:29,S0498,iPhone,HR,Safari,joined_network,16,False,True,False,,False,False,15
+E01215,2026-05-10 16:36:32,S0497,iPad,HR,Chrome,joined_network,16,False,True,False,,False,False,15
+E01220,2026-05-10 16:36:49,S0499,iPhone,Operations,Chrome,portal_loaded,16,False,True,False,,False,False,25
+E01224,2026-05-10 16:37:03,S0501,iPhone,Operations,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01221,2026-05-10 16:37:10,S0499,iPhone,Operations,Chrome,form_started,16,False,True,False,,False,False,53
+E01222,2026-05-10 16:37:29,S0499,iPhone,Operations,Chrome,submitted,16,False,True,True,[REDACTED],False,False,88
+E01225,2026-05-10 16:39:02,S0502,iPhone,Sales,Firefox,ssid_seen,16,False,True,False,,False,False,5
+E01229,2026-05-10 16:40:06,S0504,Windows Laptop,Student/Guest,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01226,2026-05-10 16:40:14,S0503,iPad,Sales,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01227,2026-05-10 16:40:33,S0503,iPad,Sales,Edge,joined_network,16,False,True,False,,False,False,15
+E01228,2026-05-10 16:40:47,S0503,iPad,Sales,Edge,portal_loaded,16,False,True,False,,False,False,25
+E01230,2026-05-10 16:41:12,S0505,Chromebook,Finance,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01231,2026-05-10 16:42:14,S0506,Android,Student/Guest,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01232,2026-05-10 16:42:27,S0506,Android,Student/Guest,Safari,joined_network,16,False,True,False,,False,False,15
+E01233,2026-05-10 16:44:02,S0507,iPhone,IT,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01234,2026-05-10 16:44:21,S0507,iPhone,IT,Chrome,joined_network,16,False,True,False,,False,False,15
+E01235,2026-05-10 16:44:48,S0507,iPhone,IT,Chrome,portal_loaded,16,False,True,False,,False,False,25
+E01236,2026-05-10 16:45:09,S0507,iPhone,IT,Chrome,form_started,16,False,True,False,,False,False,53
+E01237,2026-05-10 16:45:21,S0507,iPhone,IT,Chrome,submitted,16,False,True,True,[REDACTED],False,False,88
+E01238,2026-05-10 16:47:02,S0508,Windows Laptop,Student/Guest,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01239,2026-05-10 16:47:20,S0508,Windows Laptop,Student/Guest,Safari,joined_network,16,False,True,False,,False,False,15
+E01240,2026-05-10 16:47:53,S0508,Windows Laptop,Student/Guest,Safari,portal_loaded,16,False,True,False,,False,False,25
+E01241,2026-05-10 16:48:10,S0508,Windows Laptop,Student/Guest,Safari,form_started,16,False,True,False,,False,False,45
+E01242,2026-05-10 16:48:34,S0508,Windows Laptop,Student/Guest,Safari,submitted,16,False,True,True,[REDACTED],False,False,80
+E01246,2026-05-10 16:49:07,S0510,Windows Laptop,Student/Guest,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01243,2026-05-10 16:49:09,S0509,Windows Laptop,IT,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01244,2026-05-10 16:49:33,S0509,Windows Laptop,IT,Chrome,joined_network,16,False,True,False,,False,False,15
+E01245,2026-05-10 16:49:45,S0509,Windows Laptop,IT,Chrome,portal_loaded,16,False,True,False,,False,False,25
+E01247,2026-05-10 16:52:07,S0511,Android,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01248,2026-05-10 16:52:13,S0512,MacBook,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01249,2026-05-10 16:53:03,S0513,iPhone,IT,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01255,2026-05-10 16:55:09,S0515,iPhone,Student/Guest,Edge,ssid_seen,16,False,True,False,,False,False,5
+E01250,2026-05-10 16:55:10,S0514,Chromebook,HR,Firefox,ssid_seen,16,False,True,False,,False,False,5
+E01251,2026-05-10 16:55:31,S0514,Chromebook,HR,Firefox,joined_network,16,False,True,False,,False,False,15
+E01256,2026-05-10 16:55:34,S0515,iPhone,Student/Guest,Edge,joined_network,16,False,True,False,,False,False,15
+E01257,2026-05-10 16:55:41,S0515,iPhone,Student/Guest,Edge,portal_loaded,16,False,True,False,,False,False,25
+E01252,2026-05-10 16:55:45,S0514,Chromebook,HR,Firefox,portal_loaded,16,False,True,False,,False,False,25
+E01253,2026-05-10 16:56:05,S0514,Chromebook,HR,Firefox,form_started,16,False,True,False,,False,False,45
+E01258,2026-05-10 16:56:06,S0516,Chromebook,Sales,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01259,2026-05-10 16:56:21,S0516,Chromebook,Sales,Chrome,joined_network,16,False,True,False,,False,False,15
+E01254,2026-05-10 16:56:28,S0514,Chromebook,HR,Firefox,submitted,16,False,True,True,[REDACTED],False,False,80
+E01260,2026-05-10 16:57:13,S0517,MacBook,Finance,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01261,2026-05-10 16:58:01,S0518,Windows Laptop,HR,Firefox,ssid_seen,16,False,True,False,,False,False,5
+E01262,2026-05-10 16:58:33,S0518,Windows Laptop,HR,Firefox,joined_network,16,False,True,False,,False,False,15
+E01263,2026-05-10 16:58:49,S0518,Windows Laptop,HR,Firefox,portal_loaded,16,False,True,False,,False,False,25
+E01264,2026-05-10 16:59:05,S0519,Chromebook,HR,Safari,ssid_seen,16,False,True,False,,False,False,5
+E01265,2026-05-10 16:59:12,S0520,Android,HR,Chrome,ssid_seen,16,False,True,False,,False,False,5
+E01266,2026-05-10 16:59:20,S0520,Android,HR,Chrome,joined_network,16,False,True,False,,False,False,15
+E01267,2026-05-10 16:59:42,S0520,Android,HR,Chrome,portal_loaded,16,False,True,False,,False,False,25
